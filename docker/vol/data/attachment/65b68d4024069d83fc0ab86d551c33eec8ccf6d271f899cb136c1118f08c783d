@@ -1,0 +1,107 @@
+Delivered-To: alfiejames717@gmail.com
+Received: by 2002:a05:7010:4a86:b0:4a0:761f:355b with SMTP id k6csp2747142mdn;
+        Sat, 8 Nov 2025 12:09:46 -0800 (PST)
+X-Received: by 2002:a17:903:1207:b0:297:d4a5:5e01 with SMTP id
+ d9443c01a7336-297e56d6744mr23183565ad.7.1762632586349;
+        Sat, 08 Nov 2025 12:09:46 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762632586; cv=none;
+        d=google.com; s=arc-20240605;
+        b=iu0PINTFG7BB33TYzamzsbWeJirruk3FZ0eca8WIQPu9E53AHSS2PntQ0fwezJZyX3
+         pKQLaLnjntilvnQsKMGc+///Xa1oZhwUV7dcuem9nxCSJv1wU/Xs67DJozMXPJmbKKK9
+         JWUmoEsjhG474sXYv1cdvU63IWL66kc+XJy8rCObQ5NEdgXcsWh3ST/SFkkG4a4C0+gf
+         porJQSQGSFDbw9Z+XSp3jldWSd0CxRaYIcta0Fji2dv60TCwD88byi1PogaUSrySc6Ov
+         MvUYpbaQ3l2R9F7z0hwC3IOCxwVNUrowxREFUQEUxcj5hdHo67zgMNR8oiI42td0dOwj
+         0e3w==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=oU0BDPRi8l4oYuTMTbLvIxtqUkOYw8dBsMTU7gxXfAw=;
+        fh=rxLkxjd4uKSuqbplxNIULexJOpQSqV6x/gPfYYnV+3o=;
+        b=EyA8jgaN3HAEXM+LuS8L0A8OyJKuXLzhPTVy5VwR/jJEUyEmt5Jwd6mjNS5gMIEcjW
+         g+daR2OHSQaTg15+EcT5cSrBTVj/5NmnCIWse8dS9RFDtBkKnYP8O5hIfIEkUYts3nFf
+         CRZr3nMrPPNfoCdGPlcduLJyBIh4SeHGGyDw+AM4aTcKxr8mFZfSct1/O9705X0hsPWf
+         NTby+OxnTQR8kOJbgvQ1uZhTBAtU6ZV5RzRTDhJmkDl+fozZBvL0qm1gCMrOjdSJwnfu
+         xMeLk2ogi+d9pFwWzRVK0ulB1kTBfBmn+jAp4fd0VYMP5FiJwUACW1SQTOfhTKf8T53F
+         Kvnw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=Rk4kRyqL;
+       spf=pass (google.com: domain of izadi.fikri@gmail.com designates
+ 209.85.220.41 as permitted sender) smtp.mailfrom=izadi.fikri@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <izadi.fikri@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com.
+ [209.85.220.41])
+        by mx.google.com with SMTPS id
+ d9443c01a7336-297d7cfb419sor18084065ad.6.2025.11.08.12.09.46
+        for <alfiejames717@gmail.com>
+        (Google Transport Security);
+        Sat, 08 Nov 2025 12:09:46 -0800 (PST)
+Received-SPF: pass (google.com: domain of izadi.fikri@gmail.com designates
+ 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=Rk4kRyqL;
+       spf=pass (google.com: domain of izadi.fikri@gmail.com designates
+ 209.85.220.41 as permitted sender) smtp.mailfrom=izadi.fikri@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1762632585; x=1763237385; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=oU0BDPRi8l4oYuTMTbLvIxtqUkOYw8dBsMTU7gxXfAw=;
+        b=Rk4kRyqLZ6fKLCG1si/3CIeS5Y8hFdKaI9TGNnlFFBPqK5hIphq7DoEGZWfuMNpJuB
+         c51eIIEtz4lJpXekdM9eLbPXqdyAAA9D2R3vLo0nrNpqiCPfTK9TE6dP8OgL3OKB58dV
+         sUwJK1TcWXmC2pv9jAwSL5/lnlQSBOKwsg6sa7s9ANG9Q1BldSpcPmRAdKptoC5lEvOp
+         VfZv8GO5Nw+LKeLcMa1/muvImFGovnnoGgLCbm3IP99r2Mc/qiJvl+kRjG0RrOxkLhMG
+         nSfwAfM3oCZH6WRWR5fMW73W0sBsjLjt0HcMZ1b++l40DfzIchgWZExLNl46UH0VVGAO
+         UDOA==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1762632585; x=1763237385;
+        h=to:subject:message-id:date:from:mime-version:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=oU0BDPRi8l4oYuTMTbLvIxtqUkOYw8dBsMTU7gxXfAw=;
+        b=MdIRtRVgebczYYyEx2RLDKaqS9K4M8r1X2yiuXgE9gfvYvjoa/wixWRK2y0ugiD0Sg
+         qtOy//5qxa2kNFlhN5AtO+yzjIf7prZG5cBO+d/ahItG/lmnF2Ek4XqidE7Z9LkGNsJn
+         jZ2vgyt/0I65kYcrUrpYKKHrv5qEGUue1OZ3VNiPc9fAjKXgcug0ZYOfHclNq6dPOufm
+         dy1k9e7x0CU7+WCYYpDsYxM8miiydPzh31f6Kq47C2m4oMRA82DAejsAqTmZvC/hgsTn
+         +IjB7oKBecUTej0wInQHu69m8fWyW83Z90xVTd0oplM/85Wn5W6bcnmvgZmykmWyPyZP
+         icYw==
+X-Gm-Message-State: AOJu0Ywc/LVlwMMmbaINI3/CJdxRzZjXlk060wmviwD9DcQEh7cXiNnE
+	WcDk/XFHgeZ5Gub98CDi28hUEuCNXBgNBAh/uvu+Yr3E70I9gDH8X5HXsRpzcgsnLgBAfq1fzxQ
+	BpSccvjn1Lh+859RsqtRqnb1Ut1le+wG0XwmRODaycw==
+X-Gm-Gg: ASbGnct9tPy+8BL1GoVdhz0z9484klk0EjDlDa45L5G6lKbobPsG1aKs9jAZt0ep8zR
+	bMIOLw8EoKSIF9L6XpXAbjnN1eGqnUhX4wHD8WIPYfqj6/YcMC65V9p5Jt0YvYd3BHOEENlv8a/
+	uljTLytmiwbJ20C+szMQan/8TOYF/g7qhBDhkqTRzuOPZruwp1aSuBq5nIUmMl2iknlPnWSWLZB
+	ISCxXUO7P5yh02y8aBrUjErOwHphx7HpV9cQHTTzJe/FB++A9NB0LCXp2LNtyfVmcgMJpkaZFvT
+	yA7kHBQdnOC47aV/BT4GIKxx4iwT
+X-Google-Smtp-Source: 
+ AGHT+IHpyI3j2c+u6R0sAMABu5eOcxBAr47ID2GG4ud/0sp8fLhpVSUMUKhOdGNh32Wmvm/NN/wR61ld2BTEh5j1tG0=
+X-Received: by 2002:a17:902:b715:b0:295:3a79:e7e5 with SMTP id
+ d9443c01a7336-297e56be19dmr27505555ad.34.1762632585392; Sat, 08 Nov 2025
+ 12:09:45 -0800 (PST)
+MIME-Version: 1.0
+From: Fikri Izadi bin Mohd Fadzil <izadi.fikri@gmail.com>
+Date: Sun, 9 Nov 2025 04:09:33 +0800
+X-Gm-Features: AWmQ_bnlfi2K_8eWAfv6JHbX7fmx5U4rXhXQbhhnP2qOcyvD0vy_jL98KJM0xDY
+Message-ID: 
+ <CAPgg__PLX0yOLxP_153f=vHFw9fNxwkBqR-GLJ6VCU+wHC+z7g@mail.gmail.com>
+Subject: Your ThePhish monitored email address
+To: "alfiejames717@gmail.com" <alfiejames717@gmail.com>
+Content-Type: multipart/alternative; boundary="0000000000001f34c206431ae1e7"
+
+--0000000000001f34c206431ae1e7
+Content-Type: text/plain; charset="UTF-8"
+
+  IMMEDIATE ACTION REQUIRED: Your Microsoft Account is Suspended - Invoice
+[MS-482-990-23]
+
+--0000000000001f34c206431ae1e7
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr">=C2=A0 IMMEDIATE ACTION REQUIRED: Your Microsoft Account i=
+s Suspended - Invoice [MS-482-990-23]=C2=A0=C2=A0</div>
+
+--0000000000001f34c206431ae1e7--

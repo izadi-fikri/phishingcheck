@@ -2,17 +2,17 @@
 	"imap" : {
 		"host" : "imap.gmail.com",
 		"port" : "993",
-		"user" : "",
-		"password" : "",
+		"user" : "alfiejames717@gmail.com",
+		"password" : "ahjz waia ffwl syjm",
 		"folder" : "inbox"
 	},
 	"thehive" : {
 		"url" : "http://thehive:9000",
-		"apikey" : ""
+		"apikey" : "PRTkGh5Domnk1UVkbdthTnAoBlx/ibHO"
 	},
 	"cortex" : {
 		"url" : "http://cortex:9001",
-		"apikey" : "",
+		"apikey" : "KOW5iwJfAXQvU/rj2X2qARRL930PFvQM",
 		"id" : "local"
 	},
 	"misp" : {

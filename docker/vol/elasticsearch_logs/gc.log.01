@@ -1,0 +1,784 @@
+[2025-11-08T15:58:46.077+0000][7][gc] Using G1
+[2025-11-08T15:58:47.584+0000][7][gc,init] Version: 15.0.1+9 (release)
+[2025-11-08T15:58:47.585+0000][7][gc,init] CPUs: 12 total, 12 available
+[2025-11-08T15:58:47.586+0000][7][gc,init] Memory: 7785M
+[2025-11-08T15:58:47.587+0000][7][gc,init] Large Page Support: Disabled
+[2025-11-08T15:58:47.589+0000][7][gc,init] NUMA Support: Disabled
+[2025-11-08T15:58:47.590+0000][7][gc,init] Compressed Oops: Enabled (32-bit)
+[2025-11-08T15:58:47.590+0000][7][gc,init] Heap Region Size: 4M
+[2025-11-08T15:58:47.591+0000][7][gc,init] Heap Min Capacity: 256M
+[2025-11-08T15:58:47.592+0000][7][gc,init] Heap Initial Capacity: 256M
+[2025-11-08T15:58:47.593+0000][7][gc,init] Heap Max Capacity: 256M
+[2025-11-08T15:58:47.594+0000][7][gc,init] Pre-touch: Enabled
+[2025-11-08T15:58:47.595+0000][7][gc,init] Parallel Workers: 10
+[2025-11-08T15:58:47.596+0000][7][gc,init] Concurrent Workers: 3
+[2025-11-08T15:58:47.597+0000][7][gc,init] Concurrent Refinement Workers: 10
+[2025-11-08T15:58:47.597+0000][7][gc,init] Periodic GC: Disabled
+[2025-11-08T15:58:47.601+0000][7][gc,cds ] Mark closed archive regions in map: [0x00000000ffc00000, 0x00000000ffc7bff8]
+[2025-11-08T15:58:47.602+0000][7][gc,cds ] Mark open archive regions in map: [0x00000000ffb00000, 0x00000000ffb51ff8]
+[2025-11-08T15:58:47.603+0000][7][gc,metaspace] CDS archive(s) mapped at: [0x0000000800000000-0x0000000800b2a000-0x0000000800b2a000), size 11706368, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 0.
+[2025-11-08T15:58:47.604+0000][7][gc,metaspace] Compressed class space mapped at: 0x0000000800b2c000-0x0000000840b2c000, size: 1073741824
+[2025-11-08T15:58:47.605+0000][7][gc,metaspace] Narrow klass base: 0x0000000800000000, Narrow klass shift: 3, Narrow klass range: 0x100000000
+[2025-11-08T15:58:49.095+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 1422655634 ns, Reaching safepoint: 468489 ns, At safepoint: 26354 ns, Total: 494843 ns
+[2025-11-08T15:58:49.325+0000][7][gc,start    ] GC(0) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:58:49.331+0000][7][gc,task     ] GC(0) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:49.331+0000][7][gc,age      ] GC(0) Desired survivor size 2097152 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:58:49.338+0000][7][gc,age      ] GC(0) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:58:49.338+0000][7][gc,age      ] GC(0) - age   1:    3796600 bytes,    3796600 total
+[2025-11-08T15:58:49.339+0000][7][gc,phases   ] GC(0)   Pre Evacuate Collection Set: 0.3ms
+[2025-11-08T15:58:49.340+0000][7][gc,phases   ] GC(0)   Merge Heap Roots: 0.3ms
+[2025-11-08T15:58:49.340+0000][7][gc,phases   ] GC(0)   Evacuate Collection Set: 3.6ms
+[2025-11-08T15:58:49.341+0000][7][gc,phases   ] GC(0)   Post Evacuate Collection Set: 1.8ms
+[2025-11-08T15:58:49.342+0000][7][gc,phases   ] GC(0)   Other: 8.0ms
+[2025-11-08T15:58:49.342+0000][7][gc,heap     ] GC(0) Eden regions: 5->0(5)
+[2025-11-08T15:58:49.343+0000][7][gc,heap     ] GC(0) Survivor regions: 0->1(1)
+[2025-11-08T15:58:49.343+0000][7][gc,heap     ] GC(0) Old regions: 0->0
+[2025-11-08T15:58:49.344+0000][7][gc,heap     ] GC(0) Archive regions: 2->2
+[2025-11-08T15:58:49.345+0000][7][gc,heap     ] GC(0) Humongous regions: 0->0
+[2025-11-08T15:58:49.345+0000][7][gc,metaspace] GC(0) Metaspace: 6691K(8576K)->6691K(8576K) NonClass: 5961K(7680K)->5961K(7680K) Class: 729K(896K)->729K(896K)
+[2025-11-08T15:58:49.346+0000][7][gc          ] GC(0) Pause Young (Normal) (G1 Evacuation Pause) 23M->7M(256M) 20.657ms
+[2025-11-08T15:58:49.346+0000][7][gc,cpu      ] GC(0) User=0.01s Sys=0.02s Real=0.02s
+[2025-11-08T15:58:49.347+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 229632728 ns, Reaching safepoint: 363866 ns, At safepoint: 21763005 ns, Total: 22126871 ns
+[2025-11-08T15:58:50.424+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1077031085 ns, Reaching safepoint: 495884 ns, At safepoint: 104259 ns, Total: 600143 ns
+[2025-11-08T15:58:51.221+0000][7][gc,start    ] GC(1) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:58:51.221+0000][7][gc,task     ] GC(1) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:51.222+0000][7][gc,age      ] GC(1) Desired survivor size 2097152 bytes, new threshold 1 (max threshold 15)
+[2025-11-08T15:58:51.242+0000][7][gc,age      ] GC(1) Age table with threshold 1 (max threshold 15)
+[2025-11-08T15:58:51.243+0000][7][gc,age      ] GC(1) - age   1:    1914320 bytes,    1914320 total
+[2025-11-08T15:58:51.244+0000][7][gc,phases   ] GC(1)   Pre Evacuate Collection Set: 0.1ms
+[2025-11-08T15:58:51.245+0000][7][gc,phases   ] GC(1)   Merge Heap Roots: 0.1ms
+[2025-11-08T15:58:51.245+0000][7][gc,phases   ] GC(1)   Evacuate Collection Set: 18.1ms
+[2025-11-08T15:58:51.246+0000][7][gc,phases   ] GC(1)   Post Evacuate Collection Set: 1.7ms
+[2025-11-08T15:58:51.247+0000][7][gc,phases   ] GC(1)   Other: 3.6ms
+[2025-11-08T15:58:51.248+0000][7][gc,heap     ] GC(1) Eden regions: 5->0(11)
+[2025-11-08T15:58:51.249+0000][7][gc,heap     ] GC(1) Survivor regions: 1->1(1)
+[2025-11-08T15:58:51.250+0000][7][gc,heap     ] GC(1) Old regions: 0->1
+[2025-11-08T15:58:51.250+0000][7][gc,heap     ] GC(1) Archive regions: 2->2
+[2025-11-08T15:58:51.251+0000][7][gc,heap     ] GC(1) Humongous regions: 0->0
+[2025-11-08T15:58:51.252+0000][7][gc,metaspace] GC(1) Metaspace: 11933K(12288K)->11933K(12288K) NonClass: 10507K(10752K)->10507K(10752K) Class: 1426K(1536K)->1426K(1536K)
+[2025-11-08T15:58:51.252+0000][7][gc          ] GC(1) Pause Young (Normal) (G1 Evacuation Pause) 27M->9M(256M) 31.734ms
+[2025-11-08T15:58:51.253+0000][7][gc,cpu      ] GC(1) User=0.06s Sys=0.00s Real=0.03s
+[2025-11-08T15:58:51.255+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 795720121 ns, Reaching safepoint: 329721 ns, At safepoint: 34013578 ns, Total: 34343299 ns
+[2025-11-08T15:58:52.670+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1414011113 ns, Reaching safepoint: 969873 ns, At safepoint: 36000 ns, Total: 1005873 ns
+[2025-11-08T15:58:53.030+0000][7][gc,start    ] GC(2) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:58:53.032+0000][7][gc,task     ] GC(2) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:53.032+0000][7][gc,age      ] GC(2) Desired survivor size 4194304 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:58:53.057+0000][7][gc,age      ] GC(2) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:58:53.058+0000][7][gc,age      ] GC(2) - age   1:    1665856 bytes,    1665856 total
+[2025-11-08T15:58:53.058+0000][7][gc,age      ] GC(2) - age   2:    1816040 bytes,    3481896 total
+[2025-11-08T15:58:53.059+0000][7][gc,phases   ] GC(2)   Pre Evacuate Collection Set: 0.1ms
+[2025-11-08T15:58:53.060+0000][7][gc,phases   ] GC(2)   Merge Heap Roots: 0.1ms
+[2025-11-08T15:58:53.060+0000][7][gc,phases   ] GC(2)   Evacuate Collection Set: 20.6ms
+[2025-11-08T15:58:53.061+0000][7][gc,phases   ] GC(2)   Post Evacuate Collection Set: 3.1ms
+[2025-11-08T15:58:53.062+0000][7][gc,phases   ] GC(2)   Other: 4.9ms
+[2025-11-08T15:58:53.063+0000][7][gc,heap     ] GC(2) Eden regions: 11->0(36)
+[2025-11-08T15:58:53.064+0000][7][gc,heap     ] GC(2) Survivor regions: 1->1(2)
+[2025-11-08T15:58:53.066+0000][7][gc,heap     ] GC(2) Old regions: 1->1
+[2025-11-08T15:58:53.067+0000][7][gc,heap     ] GC(2) Archive regions: 2->2
+[2025-11-08T15:58:53.068+0000][7][gc,heap     ] GC(2) Humongous regions: 0->0
+[2025-11-08T15:58:53.069+0000][7][gc,metaspace] GC(2) Metaspace: 14570K(15104K)->14570K(15104K) NonClass: 12891K(13312K)->12891K(13312K) Class: 1678K(1792K)->1678K(1792K)
+[2025-11-08T15:58:53.071+0000][7][gc          ] GC(2) Pause Young (Normal) (G1 Evacuation Pause) 53M->10M(256M) 40.943ms
+[2025-11-08T15:58:53.072+0000][7][gc,cpu      ] GC(2) User=0.08s Sys=0.01s Real=0.04s
+[2025-11-08T15:58:53.073+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 360341542 ns, Reaching safepoint: 288830 ns, At safepoint: 43289673 ns, Total: 43578503 ns
+[2025-11-08T15:58:53.916+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 842263970 ns, Reaching safepoint: 292186 ns, At safepoint: 6919 ns, Total: 299105 ns
+[2025-11-08T15:58:53.939+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 22244834 ns, Reaching safepoint: 238633 ns, At safepoint: 34272 ns, Total: 272905 ns
+[2025-11-08T15:58:53.966+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 26579009 ns, Reaching safepoint: 498667 ns, At safepoint: 51957 ns, Total: 550624 ns
+[2025-11-08T15:58:53.993+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 22418510 ns, Reaching safepoint: 4845437 ns, At safepoint: 18079 ns, Total: 4863516 ns
+[2025-11-08T15:58:54.007+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 13311463 ns, Reaching safepoint: 208998 ns, At safepoint: 42397 ns, Total: 251395 ns
+[2025-11-08T15:58:54.015+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 8512913 ns, Reaching safepoint: 162718 ns, At safepoint: 45353 ns, Total: 208071 ns
+[2025-11-08T15:58:54.027+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 11216463 ns, Reaching safepoint: 208730 ns, At safepoint: 34679 ns, Total: 243409 ns
+[2025-11-08T15:58:54.035+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 8258746 ns, Reaching safepoint: 157385 ns, At safepoint: 12487 ns, Total: 169872 ns
+[2025-11-08T15:58:54.045+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 9330773 ns, Reaching safepoint: 224064 ns, At safepoint: 7911 ns, Total: 231975 ns
+[2025-11-08T15:58:54.058+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 12785085 ns, Reaching safepoint: 270964 ns, At safepoint: 21331 ns, Total: 292295 ns
+[2025-11-08T15:58:54.071+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 13208257 ns, Reaching safepoint: 135551 ns, At safepoint: 6286 ns, Total: 141837 ns
+[2025-11-08T15:58:54.084+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 12701731 ns, Reaching safepoint: 107901 ns, At safepoint: 31276 ns, Total: 139177 ns
+[2025-11-08T15:58:54.090+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 6180327 ns, Reaching safepoint: 139324 ns, At safepoint: 38359 ns, Total: 177683 ns
+[2025-11-08T15:58:54.113+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 21989192 ns, Reaching safepoint: 270437 ns, At safepoint: 30639 ns, Total: 301076 ns
+[2025-11-08T15:58:54.128+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 14829503 ns, Reaching safepoint: 152640 ns, At safepoint: 39342 ns, Total: 191982 ns
+[2025-11-08T15:58:54.146+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 18233747 ns, Reaching safepoint: 384435 ns, At safepoint: 35523 ns, Total: 419958 ns
+[2025-11-08T15:58:54.157+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 10269042 ns, Reaching safepoint: 107800 ns, At safepoint: 37091 ns, Total: 144891 ns
+[2025-11-08T15:58:54.174+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 15933670 ns, Reaching safepoint: 754044 ns, At safepoint: 531001 ns, Total: 1285045 ns
+[2025-11-08T15:58:54.199+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 24559941 ns, Reaching safepoint: 238924 ns, At safepoint: 42343 ns, Total: 281267 ns
+[2025-11-08T15:58:54.210+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 6386196 ns, Reaching safepoint: 4852179 ns, At safepoint: 62024 ns, Total: 4914203 ns
+[2025-11-08T15:58:54.213+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2715128 ns, Reaching safepoint: 174815 ns, At safepoint: 35084 ns, Total: 209899 ns
+[2025-11-08T15:58:54.216+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2618608 ns, Reaching safepoint: 191395 ns, At safepoint: 42789 ns, Total: 234184 ns
+[2025-11-08T15:58:54.219+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2583054 ns, Reaching safepoint: 158394 ns, At safepoint: 31927 ns, Total: 190321 ns
+[2025-11-08T15:58:54.231+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2837628 ns, Reaching safepoint: 9378694 ns, At safepoint: 56715 ns, Total: 9435409 ns
+[2025-11-08T15:58:54.235+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 3574091 ns, Reaching safepoint: 419271 ns, At safepoint: 39169 ns, Total: 458440 ns
+[2025-11-08T15:58:54.247+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 11589170 ns, Reaching safepoint: 153770 ns, At safepoint: 44215 ns, Total: 197985 ns
+[2025-11-08T15:58:54.253+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 5863715 ns, Reaching safepoint: 378177 ns, At safepoint: 52843 ns, Total: 431020 ns
+[2025-11-08T15:58:54.257+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 4116308 ns, Reaching safepoint: 168053 ns, At safepoint: 6816 ns, Total: 174869 ns
+[2025-11-08T15:58:54.262+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 3974097 ns, Reaching safepoint: 697902 ns, At safepoint: 210851 ns, Total: 908753 ns
+[2025-11-08T15:58:54.266+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2548061 ns, Reaching safepoint: 1624626 ns, At safepoint: 106383 ns, Total: 1731009 ns
+[2025-11-08T15:58:54.270+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2700123 ns, Reaching safepoint: 323900 ns, At safepoint: 26466 ns, Total: 350366 ns
+[2025-11-08T15:58:54.277+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 4104827 ns, Reaching safepoint: 2934557 ns, At safepoint: 33577 ns, Total: 2968134 ns
+[2025-11-08T15:58:54.282+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 4900080 ns, Reaching safepoint: 443472 ns, At safepoint: 13509 ns, Total: 456981 ns
+[2025-11-08T15:58:54.285+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2480790 ns, Reaching safepoint: 156499 ns, At safepoint: 6923 ns, Total: 163422 ns
+[2025-11-08T15:58:54.291+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 4144988 ns, Reaching safepoint: 779868 ns, At safepoint: 1084200 ns, Total: 1864068 ns
+[2025-11-08T15:58:54.294+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 3155199 ns, Reaching safepoint: 470088 ns, At safepoint: 81185 ns, Total: 551273 ns
+[2025-11-08T15:58:54.313+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 17394413 ns, Reaching safepoint: 828410 ns, At safepoint: 194494 ns, Total: 1022904 ns
+[2025-11-08T15:58:54.330+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 17320937 ns, Reaching safepoint: 203677 ns, At safepoint: 33747 ns, Total: 237424 ns
+[2025-11-08T15:58:54.345+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 14213544 ns, Reaching safepoint: 564902 ns, At safepoint: 89996 ns, Total: 654898 ns
+[2025-11-08T15:58:54.477+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 123158938 ns, Reaching safepoint: 8157525 ns, At safepoint: 49015 ns, Total: 8206540 ns
+[2025-11-08T15:58:54.484+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 7155804 ns, Reaching safepoint: 391707 ns, At safepoint: 10976 ns, Total: 402683 ns
+[2025-11-08T15:58:54.488+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 3327305 ns, Reaching safepoint: 228345 ns, At safepoint: 38642 ns, Total: 266987 ns
+[2025-11-08T15:58:54.495+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 7190733 ns, Reaching safepoint: 182881 ns, At safepoint: 6433 ns, Total: 189314 ns
+[2025-11-08T15:58:54.498+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2872911 ns, Reaching safepoint: 399210 ns, At safepoint: 35232 ns, Total: 434442 ns
+[2025-11-08T15:58:54.505+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 6205745 ns, Reaching safepoint: 180385 ns, At safepoint: 8509 ns, Total: 188894 ns
+[2025-11-08T15:58:54.508+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2523476 ns, Reaching safepoint: 221534 ns, At safepoint: 32631 ns, Total: 254165 ns
+[2025-11-08T15:58:54.514+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 6505312 ns, Reaching safepoint: 398137 ns, At safepoint: 52514 ns, Total: 450651 ns
+[2025-11-08T15:58:54.517+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2694519 ns, Reaching safepoint: 175093 ns, At safepoint: 6500 ns, Total: 181593 ns
+[2025-11-08T15:58:54.520+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2694271 ns, Reaching safepoint: 378748 ns, At safepoint: 38428 ns, Total: 417176 ns
+[2025-11-08T15:58:54.524+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2753688 ns, Reaching safepoint: 312201 ns, At safepoint: 49767 ns, Total: 361968 ns
+[2025-11-08T15:58:54.530+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 5336708 ns, Reaching safepoint: 635923 ns, At safepoint: 195873 ns, Total: 831796 ns
+[2025-11-08T15:58:54.532+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 1930746 ns, Reaching safepoint: 257005 ns, At safepoint: 35966 ns, Total: 292971 ns
+[2025-11-08T15:58:54.535+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2432541 ns, Reaching safepoint: 254956 ns, At safepoint: 33999 ns, Total: 288955 ns
+[2025-11-08T15:58:54.538+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2545119 ns, Reaching safepoint: 491700 ns, At safepoint: 39739 ns, Total: 531439 ns
+[2025-11-08T15:58:54.541+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 3130764 ns, Reaching safepoint: 323814 ns, At safepoint: 64188 ns, Total: 388002 ns
+[2025-11-08T15:58:54.546+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 4151998 ns, Reaching safepoint: 312803 ns, At safepoint: 7713 ns, Total: 320516 ns
+[2025-11-08T15:58:54.549+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2978949 ns, Reaching safepoint: 350902 ns, At safepoint: 55769 ns, Total: 406671 ns
+[2025-11-08T15:58:54.552+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2157104 ns, Reaching safepoint: 283230 ns, At safepoint: 32105 ns, Total: 315335 ns
+[2025-11-08T15:58:54.556+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 4135208 ns, Reaching safepoint: 366897 ns, At safepoint: 67168 ns, Total: 434065 ns
+[2025-11-08T15:58:54.785+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 228012253 ns, Reaching safepoint: 1083016 ns, At safepoint: 80574 ns, Total: 1163590 ns
+[2025-11-08T15:58:54.794+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 7940280 ns, Reaching safepoint: 234575 ns, At safepoint: 7030 ns, Total: 241605 ns
+[2025-11-08T15:58:54.800+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 6375572 ns, Reaching safepoint: 433452 ns, At safepoint: 92935 ns, Total: 526387 ns
+[2025-11-08T15:58:54.803+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2570097 ns, Reaching safepoint: 267578 ns, At safepoint: 43213 ns, Total: 310791 ns
+[2025-11-08T15:58:54.806+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2454431 ns, Reaching safepoint: 227878 ns, At safepoint: 52191 ns, Total: 280069 ns
+[2025-11-08T15:58:54.809+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2961263 ns, Reaching safepoint: 294374 ns, At safepoint: 9039 ns, Total: 303413 ns
+[2025-11-08T15:58:54.812+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2701993 ns, Reaching safepoint: 396264 ns, At safepoint: 11260 ns, Total: 407524 ns
+[2025-11-08T15:58:54.819+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 6085119 ns, Reaching safepoint: 453375 ns, At safepoint: 52148 ns, Total: 505523 ns
+[2025-11-08T15:58:54.822+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2961237 ns, Reaching safepoint: 246656 ns, At safepoint: 55158 ns, Total: 301814 ns
+[2025-11-08T15:58:54.827+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 4380909 ns, Reaching safepoint: 351742 ns, At safepoint: 51323 ns, Total: 403065 ns
+[2025-11-08T15:58:54.830+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2344738 ns, Reaching safepoint: 199576 ns, At safepoint: 6266 ns, Total: 205842 ns
+[2025-11-08T15:58:54.832+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2460459 ns, Reaching safepoint: 341597 ns, At safepoint: 9283 ns, Total: 350880 ns
+[2025-11-08T15:58:54.837+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 3695293 ns, Reaching safepoint: 984942 ns, At safepoint: 17495 ns, Total: 1002437 ns
+[2025-11-08T15:58:54.843+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2908813 ns, Reaching safepoint: 3052386 ns, At safepoint: 73177 ns, Total: 3125563 ns
+[2025-11-08T15:58:54.846+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2509862 ns, Reaching safepoint: 251704 ns, At safepoint: 47954 ns, Total: 299658 ns
+[2025-11-08T15:58:54.849+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2032010 ns, Reaching safepoint: 446694 ns, At safepoint: 92573 ns, Total: 539267 ns
+[2025-11-08T15:58:54.851+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2052041 ns, Reaching safepoint: 500359 ns, At safepoint: 128841 ns, Total: 629200 ns
+[2025-11-08T15:58:54.855+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 3097342 ns, Reaching safepoint: 212932 ns, At safepoint: 68169 ns, Total: 281101 ns
+[2025-11-08T15:58:54.858+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 2640982 ns, Reaching safepoint: 467392 ns, At safepoint: 62032 ns, Total: 529424 ns
+[2025-11-08T15:58:54.863+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 4456104 ns, Reaching safepoint: 418722 ns, At safepoint: 31610 ns, Total: 450332 ns
+[2025-11-08T15:58:55.114+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 251130047 ns, Reaching safepoint: 301782 ns, At safepoint: 97079 ns, Total: 398861 ns
+[2025-11-08T15:58:55.326+0000][7][gc,start    ] GC(3) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:58:55.327+0000][7][gc,task     ] GC(3) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:55.328+0000][7][gc,age      ] GC(3) Desired survivor size 10485760 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:58:55.350+0000][7][gc,age      ] GC(3) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:58:55.351+0000][7][gc,age      ] GC(3) - age   1:    4892072 bytes,    4892072 total
+[2025-11-08T15:58:55.351+0000][7][gc,age      ] GC(3) - age   2:    1590592 bytes,    6482664 total
+[2025-11-08T15:58:55.352+0000][7][gc,age      ] GC(3) - age   3:    1800688 bytes,    8283352 total
+[2025-11-08T15:58:55.353+0000][7][gc,phases   ] GC(3)   Pre Evacuate Collection Set: 0.2ms
+[2025-11-08T15:58:55.353+0000][7][gc,phases   ] GC(3)   Merge Heap Roots: 0.6ms
+[2025-11-08T15:58:55.354+0000][7][gc,phases   ] GC(3)   Evacuate Collection Set: 17.1ms
+[2025-11-08T15:58:55.355+0000][7][gc,phases   ] GC(3)   Post Evacuate Collection Set: 2.0ms
+[2025-11-08T15:58:55.355+0000][7][gc,phases   ] GC(3)   Other: 7.0ms
+[2025-11-08T15:58:55.356+0000][7][gc,heap     ] GC(3) Eden regions: 36->0(35)
+[2025-11-08T15:58:55.357+0000][7][gc,heap     ] GC(3) Survivor regions: 1->3(5)
+[2025-11-08T15:58:55.357+0000][7][gc,heap     ] GC(3) Old regions: 1->1
+[2025-11-08T15:58:55.358+0000][7][gc,heap     ] GC(3) Archive regions: 2->2
+[2025-11-08T15:58:55.358+0000][7][gc,heap     ] GC(3) Humongous regions: 0->0
+[2025-11-08T15:58:55.359+0000][7][gc,metaspace] GC(3) Metaspace: 17942K(18432K)->17942K(18432K) NonClass: 15810K(16128K)->15810K(16128K) Class: 2132K(2304K)->2132K(2304K)
+[2025-11-08T15:58:55.360+0000][7][gc          ] GC(3) Pause Young (Normal) (G1 Evacuation Pause) 154M->15M(256M) 33.853ms
+[2025-11-08T15:58:55.361+0000][7][gc,cpu      ] GC(3) User=0.09s Sys=0.01s Real=0.04s
+[2025-11-08T15:58:55.361+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 210903232 ns, Reaching safepoint: 519156 ns, At safepoint: 35814630 ns, Total: 36333786 ns
+[2025-11-08T15:58:56.160+0000][7][gc,start    ] GC(4) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:58:56.161+0000][7][gc,task     ] GC(4) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:56.162+0000][7][gc,age      ] GC(4) Desired survivor size 10485760 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:58:56.178+0000][7][gc,age      ] GC(4) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:58:56.181+0000][7][gc,age      ] GC(4) - age   1:    2942592 bytes,    2942592 total
+[2025-11-08T15:58:56.182+0000][7][gc,age      ] GC(4) - age   2:    3076568 bytes,    6019160 total
+[2025-11-08T15:58:56.182+0000][7][gc,age      ] GC(4) - age   3:    1590592 bytes,    7609752 total
+[2025-11-08T15:58:56.183+0000][7][gc,age      ] GC(4) - age   4:    1800688 bytes,    9410440 total
+[2025-11-08T15:58:56.184+0000][7][gc,phases   ] GC(4)   Pre Evacuate Collection Set: 0.5ms
+[2025-11-08T15:58:56.185+0000][7][gc,phases   ] GC(4)   Merge Heap Roots: 0.5ms
+[2025-11-08T15:58:56.185+0000][7][gc,phases   ] GC(4)   Evacuate Collection Set: 11.1ms
+[2025-11-08T15:58:56.186+0000][7][gc,phases   ] GC(4)   Post Evacuate Collection Set: 3.1ms
+[2025-11-08T15:58:56.187+0000][7][gc,phases   ] GC(4)   Other: 9.0ms
+[2025-11-08T15:58:56.188+0000][7][gc,heap     ] GC(4) Eden regions: 35->0(35)
+[2025-11-08T15:58:56.189+0000][7][gc,heap     ] GC(4) Survivor regions: 3->3(5)
+[2025-11-08T15:58:56.189+0000][7][gc,heap     ] GC(4) Old regions: 1->1
+[2025-11-08T15:58:56.190+0000][7][gc,heap     ] GC(4) Archive regions: 2->2
+[2025-11-08T15:58:56.191+0000][7][gc,heap     ] GC(4) Humongous regions: 0->0
+[2025-11-08T15:58:56.191+0000][7][gc,metaspace] GC(4) Metaspace: 18486K(19328K)->18486K(19328K) NonClass: 16284K(16896K)->16284K(16896K) Class: 2202K(2432K)->2202K(2432K)
+[2025-11-08T15:58:56.192+0000][7][gc          ] GC(4) Pause Young (Normal) (G1 Evacuation Pause) 155M->16M(256M) 32.173ms
+[2025-11-08T15:58:56.193+0000][7][gc,cpu      ] GC(4) User=0.06s Sys=0.00s Real=0.04s
+[2025-11-08T15:58:56.193+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 797823912 ns, Reaching safepoint: 632287 ns, At safepoint: 33359867 ns, Total: 33992154 ns
+[2025-11-08T15:58:56.878+0000][7][gc,start    ] GC(5) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:58:56.879+0000][7][gc,task     ] GC(5) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:56.879+0000][7][gc,age      ] GC(5) Desired survivor size 10485760 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:58:56.894+0000][7][gc,age      ] GC(5) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:58:56.895+0000][7][gc,age      ] GC(5) - age   1:    3500232 bytes,    3500232 total
+[2025-11-08T15:58:56.896+0000][7][gc,age      ] GC(5) - age   2:    1882288 bytes,    5382520 total
+[2025-11-08T15:58:56.897+0000][7][gc,age      ] GC(5) - age   3:    3076048 bytes,    8458568 total
+[2025-11-08T15:58:56.898+0000][7][gc,age      ] GC(5) - age   4:    1590592 bytes,   10049160 total
+[2025-11-08T15:58:56.898+0000][7][gc,age      ] GC(5) - age   5:    1800688 bytes,   11849848 total
+[2025-11-08T15:58:56.899+0000][7][gc,phases   ] GC(5)   Pre Evacuate Collection Set: 0.4ms
+[2025-11-08T15:58:56.900+0000][7][gc,phases   ] GC(5)   Merge Heap Roots: 0.2ms
+[2025-11-08T15:58:56.901+0000][7][gc,phases   ] GC(5)   Evacuate Collection Set: 11.0ms
+[2025-11-08T15:58:56.902+0000][7][gc,phases   ] GC(5)   Post Evacuate Collection Set: 2.8ms
+[2025-11-08T15:58:56.903+0000][7][gc,phases   ] GC(5)   Other: 6.8ms
+[2025-11-08T15:58:56.903+0000][7][gc,heap     ] GC(5) Eden regions: 35->0(35)
+[2025-11-08T15:58:56.904+0000][7][gc,heap     ] GC(5) Survivor regions: 3->3(5)
+[2025-11-08T15:58:56.904+0000][7][gc,heap     ] GC(5) Old regions: 1->1
+[2025-11-08T15:58:56.905+0000][7][gc,heap     ] GC(5) Archive regions: 2->2
+[2025-11-08T15:58:56.905+0000][7][gc,heap     ] GC(5) Humongous regions: 0->0
+[2025-11-08T15:58:56.906+0000][7][gc,metaspace] GC(5) Metaspace: 18939K(19712K)->18939K(19712K) NonClass: 16663K(17152K)->16663K(17152K) Class: 2275K(2560K)->2275K(2560K)
+[2025-11-08T15:58:56.907+0000][7][gc          ] GC(5) Pause Young (Normal) (G1 Evacuation Pause) 156M->19M(256M) 28.489ms
+[2025-11-08T15:58:56.907+0000][7][gc,cpu      ] GC(5) User=0.05s Sys=0.01s Real=0.03s
+[2025-11-08T15:58:56.908+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 684689568 ns, Reaching safepoint: 186656 ns, At safepoint: 30091692 ns, Total: 30278348 ns
+[2025-11-08T15:58:57.330+0000][7][gc,start    ] GC(6) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:58:57.331+0000][7][gc,task     ] GC(6) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:57.332+0000][7][gc,age      ] GC(6) Desired survivor size 10485760 bytes, new threshold 5 (max threshold 15)
+[2025-11-08T15:58:57.349+0000][7][gc,age      ] GC(6) Age table with threshold 5 (max threshold 15)
+[2025-11-08T15:58:57.350+0000][7][gc,age      ] GC(6) - age   1:    1835352 bytes,    1835352 total
+[2025-11-08T15:58:57.352+0000][7][gc,age      ] GC(6) - age   2:    1365568 bytes,    3200920 total
+[2025-11-08T15:58:57.352+0000][7][gc,age      ] GC(6) - age   3:    1882288 bytes,    5083208 total
+[2025-11-08T15:58:57.353+0000][7][gc,age      ] GC(6) - age   4:    3075520 bytes,    8158728 total
+[2025-11-08T15:58:57.353+0000][7][gc,age      ] GC(6) - age   5:    1590592 bytes,    9749320 total
+[2025-11-08T15:58:57.354+0000][7][gc,phases   ] GC(6)   Pre Evacuate Collection Set: 0.4ms
+[2025-11-08T15:58:57.355+0000][7][gc,phases   ] GC(6)   Merge Heap Roots: 0.4ms
+[2025-11-08T15:58:57.355+0000][7][gc,phases   ] GC(6)   Evacuate Collection Set: 14.6ms
+[2025-11-08T15:58:57.356+0000][7][gc,phases   ] GC(6)   Post Evacuate Collection Set: 1.7ms
+[2025-11-08T15:58:57.358+0000][7][gc,phases   ] GC(6)   Other: 7.3ms
+[2025-11-08T15:58:57.358+0000][7][gc,heap     ] GC(6) Eden regions: 35->0(35)
+[2025-11-08T15:58:57.359+0000][7][gc,heap     ] GC(6) Survivor regions: 3->3(5)
+[2025-11-08T15:58:57.360+0000][7][gc,heap     ] GC(6) Old regions: 1->2
+[2025-11-08T15:58:57.360+0000][7][gc,heap     ] GC(6) Archive regions: 2->2
+[2025-11-08T15:58:57.361+0000][7][gc,heap     ] GC(6) Humongous regions: 0->0
+[2025-11-08T15:58:57.362+0000][7][gc,metaspace] GC(6) Metaspace: 19247K(20224K)->19247K(20224K) NonClass: 16939K(17664K)->16939K(17664K) Class: 2308K(2560K)->2308K(2560K)
+[2025-11-08T15:58:57.363+0000][7][gc          ] GC(6) Pause Young (Normal) (G1 Evacuation Pause) 159M->19M(256M) 32.917ms
+[2025-11-08T15:58:57.364+0000][7][gc,cpu      ] GC(6) User=0.07s Sys=0.01s Real=0.04s
+[2025-11-08T15:58:57.364+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 421237872 ns, Reaching safepoint: 234677 ns, At safepoint: 34722264 ns, Total: 34956941 ns
+[2025-11-08T15:58:57.767+0000][7][gc,start    ] GC(7) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:58:57.768+0000][7][gc,task     ] GC(7) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:57.769+0000][7][gc,age      ] GC(7) Desired survivor size 10485760 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:58:57.790+0000][7][gc,age      ] GC(7) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:58:57.792+0000][7][gc,age      ] GC(7) - age   1:    1739656 bytes,    1739656 total
+[2025-11-08T15:58:57.793+0000][7][gc,age      ] GC(7) - age   2:    1353616 bytes,    3093272 total
+[2025-11-08T15:58:57.796+0000][7][gc,age      ] GC(7) - age   3:    1364928 bytes,    4458200 total
+[2025-11-08T15:58:57.797+0000][7][gc,age      ] GC(7) - age   4:    1882256 bytes,    6340456 total
+[2025-11-08T15:58:57.797+0000][7][gc,age      ] GC(7) - age   5:    3071568 bytes,    9412024 total
+[2025-11-08T15:58:57.798+0000][7][gc,age      ] GC(7) - age   6:    1590592 bytes,   11002616 total
+[2025-11-08T15:58:57.799+0000][7][gc,phases   ] GC(7)   Pre Evacuate Collection Set: 0.3ms
+[2025-11-08T15:58:57.800+0000][7][gc,phases   ] GC(7)   Merge Heap Roots: 0.7ms
+[2025-11-08T15:58:57.801+0000][7][gc,phases   ] GC(7)   Evacuate Collection Set: 11.1ms
+[2025-11-08T15:58:57.802+0000][7][gc,phases   ] GC(7)   Post Evacuate Collection Set: 2.4ms
+[2025-11-08T15:58:57.803+0000][7][gc,phases   ] GC(7)   Other: 17.7ms
+[2025-11-08T15:58:57.804+0000][7][gc,heap     ] GC(7) Eden regions: 35->0(35)
+[2025-11-08T15:58:57.807+0000][7][gc,heap     ] GC(7) Survivor regions: 3->3(5)
+[2025-11-08T15:58:57.808+0000][7][gc,heap     ] GC(7) Old regions: 2->2
+[2025-11-08T15:58:57.809+0000][7][gc,heap     ] GC(7) Archive regions: 2->2
+[2025-11-08T15:58:57.810+0000][7][gc,heap     ] GC(7) Humongous regions: 0->0
+[2025-11-08T15:58:57.810+0000][7][gc,metaspace] GC(7) Metaspace: 19383K(20224K)->19383K(20224K) NonClass: 17050K(17664K)->17050K(17664K) Class: 2333K(2560K)->2333K(2560K)
+[2025-11-08T15:58:57.811+0000][7][gc          ] GC(7) Pause Young (Normal) (G1 Evacuation Pause) 159M->20M(256M) 44.277ms
+[2025-11-08T15:58:57.812+0000][7][gc,cpu      ] GC(7) User=0.04s Sys=0.02s Real=0.04s
+[2025-11-08T15:58:57.813+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 402097045 ns, Reaching safepoint: 453309 ns, At safepoint: 46076378 ns, Total: 46529687 ns
+[2025-11-08T15:58:58.200+0000][7][gc,start    ] GC(8) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:58:58.201+0000][7][gc,task     ] GC(8) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:58.202+0000][7][gc,age      ] GC(8) Desired survivor size 10485760 bytes, new threshold 6 (max threshold 15)
+[2025-11-08T15:58:58.218+0000][7][gc,age      ] GC(8) Age table with threshold 6 (max threshold 15)
+[2025-11-08T15:58:58.219+0000][7][gc,age      ] GC(8) - age   1:     888736 bytes,     888736 total
+[2025-11-08T15:58:58.220+0000][7][gc,age      ] GC(8) - age   2:     255504 bytes,    1144240 total
+[2025-11-08T15:58:58.221+0000][7][gc,age      ] GC(8) - age   3:    1353616 bytes,    2497856 total
+[2025-11-08T15:58:58.222+0000][7][gc,age      ] GC(8) - age   4:    1364928 bytes,    3862784 total
+[2025-11-08T15:58:58.223+0000][7][gc,age      ] GC(8) - age   5:    1882256 bytes,    5745040 total
+[2025-11-08T15:58:58.224+0000][7][gc,age      ] GC(8) - age   6:    3071568 bytes,    8816608 total
+[2025-11-08T15:58:58.225+0000][7][gc,phases   ] GC(8)   Pre Evacuate Collection Set: 0.2ms
+[2025-11-08T15:58:58.225+0000][7][gc,phases   ] GC(8)   Merge Heap Roots: 0.3ms
+[2025-11-08T15:58:58.232+0000][7][gc,phases   ] GC(8)   Evacuate Collection Set: 5.1ms
+[2025-11-08T15:58:58.233+0000][7][gc,phases   ] GC(8)   Post Evacuate Collection Set: 2.0ms
+[2025-11-08T15:58:58.234+0000][7][gc,phases   ] GC(8)   Other: 16.9ms
+[2025-11-08T15:58:58.234+0000][7][gc,heap     ] GC(8) Eden regions: 35->0(35)
+[2025-11-08T15:58:58.235+0000][7][gc,heap     ] GC(8) Survivor regions: 3->3(5)
+[2025-11-08T15:58:58.236+0000][7][gc,heap     ] GC(8) Old regions: 2->2
+[2025-11-08T15:58:58.237+0000][7][gc,heap     ] GC(8) Archive regions: 2->2
+[2025-11-08T15:58:58.238+0000][7][gc,heap     ] GC(8) Humongous regions: 0->0
+[2025-11-08T15:58:58.239+0000][7][gc,metaspace] GC(8) Metaspace: 19603K(20608K)->19603K(20608K) NonClass: 17228K(17920K)->17228K(17920K) Class: 2375K(2688K)->2375K(2688K)
+[2025-11-08T15:58:58.240+0000][7][gc          ] GC(8) Pause Young (Normal) (G1 Evacuation Pause) 160M->20M(256M) 40.141ms
+[2025-11-08T15:58:58.241+0000][7][gc,cpu      ] GC(8) User=0.06s Sys=0.01s Real=0.05s
+[2025-11-08T15:58:58.244+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 386590404 ns, Reaching safepoint: 366590 ns, At safepoint: 43995262 ns, Total: 44361852 ns
+[2025-11-08T15:58:58.631+0000][7][gc,start    ] GC(9) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:58:58.631+0000][7][gc,task     ] GC(9) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:58.632+0000][7][gc,age      ] GC(9) Desired survivor size 10485760 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:58:58.649+0000][7][gc,age      ] GC(9) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:58:58.650+0000][7][gc,age      ] GC(9) - age   1:    1361472 bytes,    1361472 total
+[2025-11-08T15:58:58.652+0000][7][gc,age      ] GC(9) - age   2:     293272 bytes,    1654744 total
+[2025-11-08T15:58:58.653+0000][7][gc,age      ] GC(9) - age   3:     255352 bytes,    1910096 total
+[2025-11-08T15:58:58.653+0000][7][gc,age      ] GC(9) - age   4:    1353616 bytes,    3263712 total
+[2025-11-08T15:58:58.654+0000][7][gc,age      ] GC(9) - age   5:    1364256 bytes,    4627968 total
+[2025-11-08T15:58:58.655+0000][7][gc,age      ] GC(9) - age   6:    1881968 bytes,    6509936 total
+[2025-11-08T15:58:58.656+0000][7][gc,age      ] GC(9) - age   7:    3071440 bytes,    9581376 total
+[2025-11-08T15:58:58.657+0000][7][gc,phases   ] GC(9)   Pre Evacuate Collection Set: 0.2ms
+[2025-11-08T15:58:58.658+0000][7][gc,phases   ] GC(9)   Merge Heap Roots: 0.2ms
+[2025-11-08T15:58:58.659+0000][7][gc,phases   ] GC(9)   Evacuate Collection Set: 10.0ms
+[2025-11-08T15:58:58.660+0000][7][gc,phases   ] GC(9)   Post Evacuate Collection Set: 3.7ms
+[2025-11-08T15:58:58.663+0000][7][gc,phases   ] GC(9)   Other: 12.1ms
+[2025-11-08T15:58:58.665+0000][7][gc,heap     ] GC(9) Eden regions: 35->0(35)
+[2025-11-08T15:58:58.666+0000][7][gc,heap     ] GC(9) Survivor regions: 3->3(5)
+[2025-11-08T15:58:58.667+0000][7][gc,heap     ] GC(9) Old regions: 2->2
+[2025-11-08T15:58:58.668+0000][7][gc,heap     ] GC(9) Archive regions: 2->2
+[2025-11-08T15:58:58.670+0000][7][gc,heap     ] GC(9) Humongous regions: 0->0
+[2025-11-08T15:58:58.670+0000][7][gc,metaspace] GC(9) Metaspace: 19673K(20864K)->19673K(20864K) NonClass: 17285K(18176K)->17285K(18176K) Class: 2388K(2688K)->2388K(2688K)
+[2025-11-08T15:58:58.671+0000][7][gc          ] GC(9) Pause Young (Normal) (G1 Evacuation Pause) 160M->20M(256M) 40.791ms
+[2025-11-08T15:58:58.672+0000][7][gc,cpu      ] GC(9) User=0.04s Sys=0.02s Real=0.04s
+[2025-11-08T15:58:58.673+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 386164112 ns, Reaching safepoint: 279019 ns, At safepoint: 42722396 ns, Total: 43001415 ns
+[2025-11-08T15:58:59.013+0000][7][gc,start    ] GC(10) Pause Young (Concurrent Start) (Metadata GC Threshold)
+[2025-11-08T15:58:59.017+0000][7][gc,task     ] GC(10) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:59.018+0000][7][gc,age      ] GC(10) Desired survivor size 10485760 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:58:59.030+0000][7][gc,age      ] GC(10) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:58:59.030+0000][7][gc,age      ] GC(10) - age   1:    1626832 bytes,    1626832 total
+[2025-11-08T15:58:59.031+0000][7][gc,age      ] GC(10) - age   2:     412144 bytes,    2038976 total
+[2025-11-08T15:58:59.032+0000][7][gc,age      ] GC(10) - age   3:     293272 bytes,    2332248 total
+[2025-11-08T15:58:59.032+0000][7][gc,age      ] GC(10) - age   4:     255288 bytes,    2587536 total
+[2025-11-08T15:58:59.033+0000][7][gc,age      ] GC(10) - age   5:    1352576 bytes,    3940112 total
+[2025-11-08T15:58:59.034+0000][7][gc,age      ] GC(10) - age   6:    1364256 bytes,    5304368 total
+[2025-11-08T15:58:59.035+0000][7][gc,age      ] GC(10) - age   7:    1881776 bytes,    7186144 total
+[2025-11-08T15:58:59.036+0000][7][gc,age      ] GC(10) - age   8:    3071144 bytes,   10257288 total
+[2025-11-08T15:58:59.037+0000][7][gc,phases   ] GC(10)   Pre Evacuate Collection Set: 0.3ms
+[2025-11-08T15:58:59.038+0000][7][gc,phases   ] GC(10)   Merge Heap Roots: 0.2ms
+[2025-11-08T15:58:59.039+0000][7][gc,phases   ] GC(10)   Evacuate Collection Set: 8.0ms
+[2025-11-08T15:58:59.040+0000][7][gc,phases   ] GC(10)   Post Evacuate Collection Set: 2.9ms
+[2025-11-08T15:58:59.041+0000][7][gc,phases   ] GC(10)   Other: 12.1ms
+[2025-11-08T15:58:59.042+0000][7][gc,heap     ] GC(10) Eden regions: 31->0(35)
+[2025-11-08T15:58:59.043+0000][7][gc,heap     ] GC(10) Survivor regions: 3->3(5)
+[2025-11-08T15:58:59.044+0000][7][gc,heap     ] GC(10) Old regions: 2->2
+[2025-11-08T15:58:59.044+0000][7][gc,heap     ] GC(10) Archive regions: 2->2
+[2025-11-08T15:58:59.045+0000][7][gc,heap     ] GC(10) Humongous regions: 0->0
+[2025-11-08T15:58:59.046+0000][7][gc,metaspace] GC(10) Metaspace: 19960K(21248K)->19960K(21248K) NonClass: 17524K(18432K)->17524K(18432K) Class: 2435K(2816K)->2435K(2816K)
+[2025-11-08T15:58:59.047+0000][7][gc          ] GC(10) Pause Young (Concurrent Start) (Metadata GC Threshold) 142M->20M(256M) 33.613ms
+[2025-11-08T15:58:59.048+0000][7][gc,cpu      ] GC(10) User=0.03s Sys=0.00s Real=0.03s
+[2025-11-08T15:58:59.049+0000][7][gc          ] GC(11) Concurrent Cycle
+[2025-11-08T15:58:59.051+0000][7][gc,marking  ] GC(11) Concurrent Clear Claimed Marks
+[2025-11-08T15:58:59.050+0000][7][safepoint   ] Safepoint "CollectForMetadataAllocation", Time since last: 339122412 ns, Reaching safepoint: 1040293 ns, At safepoint: 36840216 ns, Total: 37880509 ns
+[2025-11-08T15:58:59.052+0000][7][gc,marking  ] GC(11) Concurrent Clear Claimed Marks 1.084ms
+[2025-11-08T15:58:59.054+0000][7][gc,marking  ] GC(11) Concurrent Scan Root Regions
+[2025-11-08T15:58:59.059+0000][7][gc,marking  ] GC(11) Concurrent Scan Root Regions 4.992ms
+[2025-11-08T15:58:59.059+0000][7][gc,marking  ] GC(11) Concurrent Mark (13.028s)
+[2025-11-08T15:58:59.060+0000][7][gc,marking  ] GC(11) Concurrent Mark From Roots
+[2025-11-08T15:58:59.062+0000][7][gc,task     ] GC(11) Using 3 workers of 3 for marking
+[2025-11-08T15:58:59.073+0000][7][gc,marking  ] GC(11) Concurrent Mark From Roots 13.235ms
+[2025-11-08T15:58:59.075+0000][7][gc,marking  ] GC(11) Concurrent Preclean
+[2025-11-08T15:58:59.076+0000][7][gc,marking  ] GC(11) Concurrent Preclean 0.977ms
+[2025-11-08T15:58:59.078+0000][7][gc,marking  ] GC(11) Concurrent Mark (13.028s, 13.046s) 18.312ms
+[2025-11-08T15:58:59.083+0000][7][gc,start    ] GC(11) Pause Remark
+[2025-11-08T15:58:59.104+0000][7][gc          ] GC(11) Pause Remark 28M->28M(256M) 20.056ms
+[2025-11-08T15:58:59.104+0000][7][gc,cpu      ] GC(11) User=0.01s Sys=0.00s Real=0.02s
+[2025-11-08T15:58:59.105+0000][7][safepoint   ] Safepoint "G1Concurrent", Time since last: 32064885 ns, Reaching safepoint: 1219254 ns, At safepoint: 21132499 ns, Total: 22351753 ns
+[2025-11-08T15:58:59.105+0000][7][gc,marking  ] GC(11) Concurrent Rebuild Remembered Sets
+[2025-11-08T15:58:59.127+0000][7][gc,marking  ] GC(11) Concurrent Rebuild Remembered Sets 22.435ms
+[2025-11-08T15:58:59.130+0000][7][gc,start    ] GC(11) Pause Cleanup
+[2025-11-08T15:58:59.131+0000][7][gc          ] GC(11) Pause Cleanup 32M->32M(256M) 0.825ms
+[2025-11-08T15:58:59.132+0000][7][gc,cpu      ] GC(11) User=0.00s Sys=0.00s Real=0.00s
+[2025-11-08T15:58:59.132+0000][7][safepoint   ] Safepoint "G1Concurrent", Time since last: 24384390 ns, Reaching safepoint: 1184328 ns, At safepoint: 2087294 ns, Total: 3271622 ns
+[2025-11-08T15:58:59.133+0000][7][gc,marking  ] GC(11) Concurrent Cleanup for Next Mark
+[2025-11-08T15:58:59.134+0000][7][gc,marking  ] GC(11) Concurrent Cleanup for Next Mark 1.722ms
+[2025-11-08T15:58:59.136+0000][7][gc          ] GC(11) Concurrent Cycle 86.791ms
+[2025-11-08T15:58:59.599+0000][7][gc,start    ] GC(12) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:58:59.600+0000][7][gc,task     ] GC(12) Using 6 workers of 10 for evacuation
+[2025-11-08T15:58:59.601+0000][7][gc,age      ] GC(12) Desired survivor size 10485760 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:58:59.611+0000][7][gc,age      ] GC(12) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:58:59.611+0000][7][gc,age      ] GC(12) - age   1:    2054832 bytes,    2054832 total
+[2025-11-08T15:58:59.612+0000][7][gc,age      ] GC(12) - age   2:    1606616 bytes,    3661448 total
+[2025-11-08T15:58:59.613+0000][7][gc,age      ] GC(12) - age   3:     411152 bytes,    4072600 total
+[2025-11-08T15:58:59.614+0000][7][gc,age      ] GC(12) - age   4:     293208 bytes,    4365808 total
+[2025-11-08T15:58:59.614+0000][7][gc,age      ] GC(12) - age   5:     255288 bytes,    4621096 total
+[2025-11-08T15:58:59.615+0000][7][gc,age      ] GC(12) - age   6:    1352576 bytes,    5973672 total
+[2025-11-08T15:58:59.616+0000][7][gc,age      ] GC(12) - age   7:    1364256 bytes,    7337928 total
+[2025-11-08T15:58:59.616+0000][7][gc,age      ] GC(12) - age   8:    1881776 bytes,    9219704 total
+[2025-11-08T15:58:59.617+0000][7][gc,age      ] GC(12) - age   9:    3071144 bytes,   12290848 total
+[2025-11-08T15:58:59.618+0000][7][gc,phases   ] GC(12)   Pre Evacuate Collection Set: 0.4ms
+[2025-11-08T15:58:59.619+0000][7][gc,phases   ] GC(12)   Merge Heap Roots: 0.4ms
+[2025-11-08T15:58:59.620+0000][7][gc,phases   ] GC(12)   Evacuate Collection Set: 7.0ms
+[2025-11-08T15:58:59.620+0000][7][gc,phases   ] GC(12)   Post Evacuate Collection Set: 1.6ms
+[2025-11-08T15:58:59.625+0000][7][gc,phases   ] GC(12)   Other: 9.7ms
+[2025-11-08T15:58:59.626+0000][7][gc,heap     ] GC(12) Eden regions: 35->0(34)
+[2025-11-08T15:58:59.627+0000][7][gc,heap     ] GC(12) Survivor regions: 3->4(5)
+[2025-11-08T15:58:59.628+0000][7][gc,heap     ] GC(12) Old regions: 2->2
+[2025-11-08T15:58:59.628+0000][7][gc,heap     ] GC(12) Archive regions: 2->2
+[2025-11-08T15:58:59.636+0000][7][gc,heap     ] GC(12) Humongous regions: 0->0
+[2025-11-08T15:58:59.637+0000][7][gc,metaspace] GC(12) Metaspace: 20032K(21504K)->20032K(21504K) NonClass: 17579K(18688K)->17579K(18688K) Class: 2453K(2816K)->2453K(2816K)
+[2025-11-08T15:58:59.638+0000][7][gc          ] GC(12) Pause Young (Normal) (G1 Evacuation Pause) 160M->23M(256M) 38.856ms
+[2025-11-08T15:58:59.639+0000][7][gc,cpu      ] GC(12) User=0.05s Sys=0.00s Real=0.04s
+[2025-11-08T15:58:59.639+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 466265603 ns, Reaching safepoint: 451038 ns, At safepoint: 40208654 ns, Total: 40659692 ns
+[2025-11-08T15:59:00.097+0000][7][gc,start    ] GC(13) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:59:00.098+0000][7][gc,task     ] GC(13) Using 6 workers of 10 for evacuation
+[2025-11-08T15:59:00.099+0000][7][gc,age      ] GC(13) Desired survivor size 10485760 bytes, new threshold 9 (max threshold 15)
+[2025-11-08T15:59:00.115+0000][7][gc,age      ] GC(13) Age table with threshold 9 (max threshold 15)
+[2025-11-08T15:59:00.115+0000][7][gc,age      ] GC(13) - age   1:     686168 bytes,     686168 total
+[2025-11-08T15:59:00.116+0000][7][gc,age      ] GC(13) - age   2:     389376 bytes,    1075544 total
+[2025-11-08T15:59:00.118+0000][7][gc,age      ] GC(13) - age   3:    1606616 bytes,    2682160 total
+[2025-11-08T15:59:00.119+0000][7][gc,age      ] GC(13) - age   4:     410936 bytes,    3093096 total
+[2025-11-08T15:59:00.120+0000][7][gc,age      ] GC(13) - age   5:     293208 bytes,    3386304 total
+[2025-11-08T15:59:00.121+0000][7][gc,age      ] GC(13) - age   6:     254744 bytes,    3641048 total
+[2025-11-08T15:59:00.122+0000][7][gc,age      ] GC(13) - age   7:    1352576 bytes,    4993624 total
+[2025-11-08T15:59:00.123+0000][7][gc,age      ] GC(13) - age   8:    1364256 bytes,    6357880 total
+[2025-11-08T15:59:00.124+0000][7][gc,age      ] GC(13) - age   9:    1881776 bytes,    8239656 total
+[2025-11-08T15:59:00.127+0000][7][gc,phases   ] GC(13)   Pre Evacuate Collection Set: 0.2ms
+[2025-11-08T15:59:00.128+0000][7][gc,phases   ] GC(13)   Merge Heap Roots: 0.1ms
+[2025-11-08T15:59:00.131+0000][7][gc,phases   ] GC(13)   Evacuate Collection Set: 12.5ms
+[2025-11-08T15:59:00.132+0000][7][gc,phases   ] GC(13)   Post Evacuate Collection Set: 1.9ms
+[2025-11-08T15:59:00.133+0000][7][gc,phases   ] GC(13)   Other: 15.1ms
+[2025-11-08T15:59:00.133+0000][7][gc,heap     ] GC(13) Eden regions: 34->0(35)
+[2025-11-08T15:59:00.134+0000][7][gc,heap     ] GC(13) Survivor regions: 4->3(5)
+[2025-11-08T15:59:00.135+0000][7][gc,heap     ] GC(13) Old regions: 2->3
+[2025-11-08T15:59:00.135+0000][7][gc,heap     ] GC(13) Archive regions: 2->2
+[2025-11-08T15:59:00.136+0000][7][gc,heap     ] GC(13) Humongous regions: 0->0
+[2025-11-08T15:59:00.139+0000][7][gc,metaspace] GC(13) Metaspace: 20077K(21504K)->20077K(21504K) NonClass: 17615K(18688K)->17615K(18688K) Class: 2462K(2816K)->2462K(2816K)
+[2025-11-08T15:59:00.142+0000][7][gc          ] GC(13) Pause Young (Normal) (G1 Evacuation Pause) 159M->22M(256M) 44.096ms
+[2025-11-08T15:59:00.145+0000][7][gc,cpu      ] GC(13) User=0.04s Sys=0.01s Real=0.05s
+[2025-11-08T15:59:00.151+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 457943312 ns, Reaching safepoint: 288794 ns, At safepoint: 53501220 ns, Total: 53790014 ns
+[2025-11-08T15:59:01.156+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1004610871 ns, Reaching safepoint: 486082 ns, At safepoint: 203795 ns, Total: 689877 ns
+[2025-11-08T15:59:02.160+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1002467657 ns, Reaching safepoint: 1140562 ns, At safepoint: 150161 ns, Total: 1290723 ns
+[2025-11-08T15:59:03.458+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1297973678 ns, Reaching safepoint: 463900 ns, At safepoint: 33288 ns, Total: 497188 ns
+[2025-11-08T15:59:04.465+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1005909983 ns, Reaching safepoint: 430097 ns, At safepoint: 33192 ns, Total: 463289 ns
+[2025-11-08T15:59:04.982+0000][7][gc,start    ] GC(14) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:59:04.984+0000][7][gc,task     ] GC(14) Using 6 workers of 10 for evacuation
+[2025-11-08T15:59:04.987+0000][7][gc,age      ] GC(14) Desired survivor size 10485760 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:59:05.079+0000][7][gc,age      ] GC(14) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:59:05.083+0000][7][gc,age      ] GC(14) - age   1:    9429024 bytes,    9429024 total
+[2025-11-08T15:59:05.089+0000][7][gc,age      ] GC(14) - age   2:     418136 bytes,    9847160 total
+[2025-11-08T15:59:05.092+0000][7][gc,age      ] GC(14) - age   3:     388776 bytes,   10235936 total
+[2025-11-08T15:59:05.110+0000][7][gc,age      ] GC(14) - age   4:    1602400 bytes,   11838336 total
+[2025-11-08T15:59:05.111+0000][7][gc,age      ] GC(14) - age   5:     410344 bytes,   12248680 total
+[2025-11-08T15:59:05.114+0000][7][gc,age      ] GC(14) - age   6:     292648 bytes,   12541328 total
+[2025-11-08T15:59:05.114+0000][7][gc,age      ] GC(14) - age   7:     247760 bytes,   12789088 total
+[2025-11-08T15:59:05.125+0000][7][gc,age      ] GC(14) - age   8:    1349584 bytes,   14138672 total
+[2025-11-08T15:59:05.127+0000][7][gc,age      ] GC(14) - age   9:    1360896 bytes,   15499568 total
+[2025-11-08T15:59:05.128+0000][7][gc,age      ] GC(14) - age  10:    1874392 bytes,   17373960 total
+[2025-11-08T15:59:05.129+0000][7][gc,phases   ] GC(14)   Pre Evacuate Collection Set: 8.0ms
+[2025-11-08T15:59:05.130+0000][7][gc,phases   ] GC(14)   Merge Heap Roots: 3.2ms
+[2025-11-08T15:59:05.145+0000][7][gc,phases   ] GC(14)   Evacuate Collection Set: 64.6ms
+[2025-11-08T15:59:05.149+0000][7][gc,phases   ] GC(14)   Post Evacuate Collection Set: 10.3ms
+[2025-11-08T15:59:05.150+0000][7][gc,phases   ] GC(14)   Other: 60.3ms
+[2025-11-08T15:59:05.151+0000][7][gc,heap     ] GC(14) Eden regions: 35->0(33)
+[2025-11-08T15:59:05.165+0000][7][gc,heap     ] GC(14) Survivor regions: 3->5(5)
+[2025-11-08T15:59:05.167+0000][7][gc,heap     ] GC(14) Old regions: 3->3
+[2025-11-08T15:59:05.182+0000][7][gc,heap     ] GC(14) Archive regions: 2->2
+[2025-11-08T15:59:05.182+0000][7][gc,heap     ] GC(14) Humongous regions: 0->0
+[2025-11-08T15:59:05.186+0000][7][gc,metaspace] GC(14) Metaspace: 28804K(30720K)->28804K(30720K) NonClass: 25181K(26624K)->25181K(26624K) Class: 3623K(4096K)->3623K(4096K)
+[2025-11-08T15:59:05.187+0000][7][gc          ] GC(14) Pause Young (Normal) (G1 Evacuation Pause) 162M->31M(256M) 205.025ms
+[2025-11-08T15:59:05.194+0000][7][gc,cpu      ] GC(14) User=0.36s Sys=0.02s Real=0.21s
+[2025-11-08T15:59:05.201+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 509254209 ns, Reaching safepoint: 8246184 ns, At safepoint: 218326771 ns, Total: 226572955 ns
+[2025-11-08T15:59:06.208+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1005151107 ns, Reaching safepoint: 554635 ns, At safepoint: 702870 ns, Total: 1257505 ns
+[2025-11-08T15:59:07.205+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1003388548 ns, Reaching safepoint: 1180606 ns, At safepoint: 165036 ns, Total: 1345642 ns
+[2025-11-08T15:59:08.207+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001602905 ns, Reaching safepoint: 430442 ns, At safepoint: 75838 ns, Total: 506280 ns
+[2025-11-08T15:59:09.213+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1002705993 ns, Reaching safepoint: 2970591 ns, At safepoint: 223737 ns, Total: 3194328 ns
+[2025-11-08T15:59:09.276+0000][7][gc,start    ] GC(15) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:59:09.277+0000][7][gc,task     ] GC(15) Using 6 workers of 10 for evacuation
+[2025-11-08T15:59:09.278+0000][7][gc,age      ] GC(15) Desired survivor size 10485760 bytes, new threshold 4 (max threshold 15)
+[2025-11-08T15:59:09.324+0000][7][gc,age      ] GC(15) Age table with threshold 4 (max threshold 15)
+[2025-11-08T15:59:09.324+0000][7][gc,age      ] GC(15) - age   1:   10956144 bytes,   10956144 total
+[2025-11-08T15:59:09.325+0000][7][gc,age      ] GC(15) - age   2:    8846384 bytes,   19802528 total
+[2025-11-08T15:59:09.326+0000][7][gc,age      ] GC(15) - age   3:     416080 bytes,   20218608 total
+[2025-11-08T15:59:09.327+0000][7][gc,age      ] GC(15) - age   4:     388776 bytes,   20607384 total
+[2025-11-08T15:59:09.328+0000][7][gc,phases   ] GC(15)   Pre Evacuate Collection Set: 4.0ms
+[2025-11-08T15:59:09.329+0000][7][gc,phases   ] GC(15)   Merge Heap Roots: 0.6ms
+[2025-11-08T15:59:09.330+0000][7][gc,phases   ] GC(15)   Evacuate Collection Set: 36.0ms
+[2025-11-08T15:59:09.330+0000][7][gc,phases   ] GC(15)   Post Evacuate Collection Set: 4.4ms
+[2025-11-08T15:59:09.331+0000][7][gc,phases   ] GC(15)   Other: 7.4ms
+[2025-11-08T15:59:09.332+0000][7][gc,heap     ] GC(15) Eden regions: 33->0(33)
+[2025-11-08T15:59:09.333+0000][7][gc,heap     ] GC(15) Survivor regions: 5->5(5)
+[2025-11-08T15:59:09.333+0000][7][gc,heap     ] GC(15) Old regions: 3->6
+[2025-11-08T15:59:09.334+0000][7][gc,heap     ] GC(15) Archive regions: 2->2
+[2025-11-08T15:59:09.335+0000][7][gc,heap     ] GC(15) Humongous regions: 0->0
+[2025-11-08T15:59:09.335+0000][7][gc,metaspace] GC(15) Metaspace: 29072K(31104K)->29072K(31104K) NonClass: 25419K(26880K)->25419K(26880K) Class: 3653K(4224K)->3653K(4224K)
+[2025-11-08T15:59:09.336+0000][7][gc          ] GC(15) Pause Young (Normal) (G1 Evacuation Pause) 163M->46M(256M) 60.213ms
+[2025-11-08T15:59:09.337+0000][7][gc,cpu      ] GC(15) User=0.18s Sys=0.01s Real=0.06s
+[2025-11-08T15:59:09.338+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 62738514 ns, Reaching safepoint: 290015 ns, At safepoint: 62144524 ns, Total: 62434539 ns
+[2025-11-08T15:59:11.114+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1774925014 ns, Reaching safepoint: 825280 ns, At safepoint: 171621 ns, Total: 996901 ns
+[2025-11-08T15:59:12.118+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001246043 ns, Reaching safepoint: 2565551 ns, At safepoint: 77086 ns, Total: 2642637 ns
+[2025-11-08T15:59:12.239+0000][7][gc,start    ] GC(16) Pause Young (Concurrent Start) (Metadata GC Threshold)
+[2025-11-08T15:59:12.240+0000][7][gc,task     ] GC(16) Using 6 workers of 10 for evacuation
+[2025-11-08T15:59:12.241+0000][7][gc,age      ] GC(16) Desired survivor size 10485760 bytes, new threshold 1 (max threshold 15)
+[2025-11-08T15:59:12.284+0000][7][gc,age      ] GC(16) Age table with threshold 1 (max threshold 15)
+[2025-11-08T15:59:12.285+0000][7][gc,age      ] GC(16) - age   1:   12508792 bytes,   12508792 total
+[2025-11-08T15:59:12.285+0000][7][gc,phases   ] GC(16)   Pre Evacuate Collection Set: 0.5ms
+[2025-11-08T15:59:12.286+0000][7][gc,phases   ] GC(16)   Merge Heap Roots: 0.4ms
+[2025-11-08T15:59:12.286+0000][7][gc,phases   ] GC(16)   Evacuate Collection Set: 39.8ms
+[2025-11-08T15:59:12.287+0000][7][gc,phases   ] GC(16)   Post Evacuate Collection Set: 1.8ms
+[2025-11-08T15:59:12.288+0000][7][gc,phases   ] GC(16)   Other: 3.3ms
+[2025-11-08T15:59:12.289+0000][7][gc,heap     ] GC(16) Eden regions: 24->0(30)
+[2025-11-08T15:59:12.289+0000][7][gc,heap     ] GC(16) Survivor regions: 5->4(5)
+[2025-11-08T15:59:12.291+0000][7][gc,heap     ] GC(16) Old regions: 6->11
+[2025-11-08T15:59:12.291+0000][7][gc,heap     ] GC(16) Archive regions: 2->2
+[2025-11-08T15:59:12.292+0000][7][gc,heap     ] GC(16) Humongous regions: 0->0
+[2025-11-08T15:59:12.292+0000][7][gc,metaspace] GC(16) Metaspace: 33594K(35840K)->33594K(35840K) NonClass: 29248K(30848K)->29248K(30848K) Class: 4345K(4992K)->4345K(4992K)
+[2025-11-08T15:59:12.293+0000][7][gc          ] GC(16) Pause Young (Concurrent Start) (Metadata GC Threshold) 142M->60M(256M) 53.839ms
+[2025-11-08T15:59:12.294+0000][7][gc,cpu      ] GC(16) User=0.23s Sys=0.01s Real=0.06s
+[2025-11-08T15:59:12.294+0000][7][gc          ] GC(17) Concurrent Cycle
+[2025-11-08T15:59:12.295+0000][7][gc,marking  ] GC(17) Concurrent Clear Claimed Marks
+[2025-11-08T15:59:12.296+0000][7][gc,marking  ] GC(17) Concurrent Clear Claimed Marks 0.729ms
+[2025-11-08T15:59:12.296+0000][7][gc,marking  ] GC(17) Concurrent Scan Root Regions
+[2025-11-08T15:59:12.306+0000][7][safepoint   ] Safepoint "CollectForMetadataAllocation", Time since last: 120962605 ns, Reaching safepoint: 595548 ns, At safepoint: 67027793 ns, Total: 67623341 ns
+[2025-11-08T15:59:12.316+0000][7][gc,marking  ] GC(17) Concurrent Scan Root Regions 19.631ms
+[2025-11-08T15:59:12.316+0000][7][gc,marking  ] GC(17) Concurrent Mark (26.292s)
+[2025-11-08T15:59:12.317+0000][7][gc,marking  ] GC(17) Concurrent Mark From Roots
+[2025-11-08T15:59:12.318+0000][7][gc,task     ] GC(17) Using 3 workers of 3 for marking
+[2025-11-08T15:59:12.349+0000][7][safepoint   ] Safepoint "CollectForMetadataAllocation", Time since last: 35416776 ns, Reaching safepoint: 394317 ns, At safepoint: 6691012 ns, Total: 7085329 ns
+[2025-11-08T15:59:12.358+0000][7][gc,marking  ] GC(17) Concurrent Mark From Roots 40.941ms
+[2025-11-08T15:59:12.359+0000][7][gc,marking  ] GC(17) Concurrent Preclean
+[2025-11-08T15:59:12.360+0000][7][gc,marking  ] GC(17) Concurrent Preclean 1.312ms
+[2025-11-08T15:59:12.363+0000][7][gc,marking  ] GC(17) Concurrent Mark (26.292s, 26.338s) 46.433ms
+[2025-11-08T15:59:12.366+0000][7][gc,start    ] GC(17) Pause Remark
+[2025-11-08T15:59:12.374+0000][7][gc          ] GC(17) Pause Remark 62M->62M(256M) 8.869ms
+[2025-11-08T15:59:12.375+0000][7][gc,cpu      ] GC(17) User=0.03s Sys=0.00s Real=0.01s
+[2025-11-08T15:59:12.376+0000][7][safepoint   ] Safepoint "G1Concurrent", Time since last: 15806093 ns, Reaching safepoint: 940370 ns, At safepoint: 10681527 ns, Total: 11621897 ns
+[2025-11-08T15:59:12.377+0000][7][gc,marking  ] GC(17) Concurrent Rebuild Remembered Sets
+[2025-11-08T15:59:12.419+0000][7][gc,marking  ] GC(17) Concurrent Rebuild Remembered Sets 41.954ms
+[2025-11-08T15:59:12.422+0000][7][gc,start    ] GC(17) Pause Cleanup
+[2025-11-08T15:59:12.424+0000][7][gc          ] GC(17) Pause Cleanup 62M->62M(256M) 1.654ms
+[2025-11-08T15:59:12.425+0000][7][gc,cpu      ] GC(17) User=0.01s Sys=0.00s Real=0.00s
+[2025-11-08T15:59:12.426+0000][7][safepoint   ] Safepoint "G1Concurrent", Time since last: 43768491 ns, Reaching safepoint: 1903341 ns, At safepoint: 4144816 ns, Total: 6048157 ns
+[2025-11-08T15:59:12.432+0000][7][gc,marking  ] GC(17) Concurrent Cleanup for Next Mark
+[2025-11-08T15:59:12.433+0000][7][gc,marking  ] GC(17) Concurrent Cleanup for Next Mark 1.697ms
+[2025-11-08T15:59:12.434+0000][7][gc          ] GC(17) Concurrent Cycle 140.186ms
+[2025-11-08T15:59:13.097+0000][7][gc,start    ] GC(18) Pause Young (Concurrent Start) (G1 Evacuation Pause)
+[2025-11-08T15:59:13.098+0000][7][gc,task     ] GC(18) Using 6 workers of 10 for evacuation
+[2025-11-08T15:59:13.099+0000][7][gc,age      ] GC(18) Desired survivor size 10485760 bytes, new threshold 1 (max threshold 15)
+[2025-11-08T15:59:13.164+0000][7][gc,age      ] GC(18) Age table with threshold 1 (max threshold 15)
+[2025-11-08T15:59:13.165+0000][7][gc,age      ] GC(18) - age   1:    2126328 bytes,    2126328 total
+[2025-11-08T15:59:13.165+0000][7][gc,phases   ] GC(18)   Pre Evacuate Collection Set: 0.5ms
+[2025-11-08T15:59:13.166+0000][7][gc,phases   ] GC(18)   Merge Heap Roots: 0.3ms
+[2025-11-08T15:59:13.167+0000][7][gc,phases   ] GC(18)   Evacuate Collection Set: 52.7ms
+[2025-11-08T15:59:13.167+0000][7][gc,phases   ] GC(18)   Post Evacuate Collection Set: 1.8ms
+[2025-11-08T15:59:13.168+0000][7][gc,phases   ] GC(18)   Other: 13.2ms
+[2025-11-08T15:59:13.169+0000][7][gc,heap     ] GC(18) Eden regions: 30->0(31)
+[2025-11-08T15:59:13.169+0000][7][gc,heap     ] GC(18) Survivor regions: 4->1(5)
+[2025-11-08T15:59:13.170+0000][7][gc,heap     ] GC(18) Old regions: 11->14
+[2025-11-08T15:59:13.171+0000][7][gc,heap     ] GC(18) Archive regions: 2->2
+[2025-11-08T15:59:13.172+0000][7][gc,heap     ] GC(18) Humongous regions: 0->0
+[2025-11-08T15:59:13.173+0000][7][gc,metaspace] GC(18) Metaspace: 35323K(37760K)->35323K(37760K) NonClass: 30810K(32640K)->30810K(32640K) Class: 4512K(5120K)->4512K(5120K)
+[2025-11-08T15:59:13.173+0000][7][gc          ] GC(18) Pause Young (Concurrent Start) (G1 Evacuation Pause) 180M->63M(256M) 76.450ms
+[2025-11-08T15:59:13.174+0000][7][gc,cpu      ] GC(18) User=0.17s Sys=0.02s Real=0.08s
+[2025-11-08T15:59:13.175+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 670306752 ns, Reaching safepoint: 563516 ns, At safepoint: 78359699 ns, Total: 78923215 ns
+[2025-11-08T15:59:13.175+0000][7][gc          ] GC(19) Concurrent Cycle
+[2025-11-08T15:59:13.178+0000][7][gc,marking  ] GC(19) Concurrent Clear Claimed Marks
+[2025-11-08T15:59:13.179+0000][7][gc,marking  ] GC(19) Concurrent Clear Claimed Marks 1.090ms
+[2025-11-08T15:59:13.180+0000][7][gc,marking  ] GC(19) Concurrent Scan Root Regions
+[2025-11-08T15:59:13.188+0000][7][gc,marking  ] GC(19) Concurrent Scan Root Regions 8.666ms
+[2025-11-08T15:59:13.189+0000][7][gc,marking  ] GC(19) Concurrent Mark (27.165s)
+[2025-11-08T15:59:13.190+0000][7][gc,marking  ] GC(19) Concurrent Mark From Roots
+[2025-11-08T15:59:13.198+0000][7][gc,task     ] GC(19) Using 3 workers of 3 for marking
+[2025-11-08T15:59:13.276+0000][7][gc,marking  ] GC(19) Concurrent Mark From Roots 85.447ms
+[2025-11-08T15:59:13.277+0000][7][gc,marking  ] GC(19) Concurrent Preclean
+[2025-11-08T15:59:13.278+0000][7][gc,marking  ] GC(19) Concurrent Preclean 1.411ms
+[2025-11-08T15:59:13.291+0000][7][gc,marking  ] GC(19) Concurrent Mark (27.165s, 27.266s) 101.348ms
+[2025-11-08T15:59:13.306+0000][7][gc,start    ] GC(19) Pause Remark
+[2025-11-08T15:59:13.310+0000][7][gc          ] GC(19) Pause Remark 65M->65M(256M) 4.845ms
+[2025-11-08T15:59:13.311+0000][7][gc,cpu      ] GC(19) User=0.01s Sys=0.00s Real=0.00s
+[2025-11-08T15:59:13.311+0000][7][safepoint   ] Safepoint "G1Concurrent", Time since last: 120866406 ns, Reaching safepoint: 9483723 ns, At safepoint: 5788652 ns, Total: 15272375 ns
+[2025-11-08T15:59:13.314+0000][7][gc,marking  ] GC(19) Concurrent Rebuild Remembered Sets
+[2025-11-08T15:59:13.365+0000][7][gc,marking  ] GC(19) Concurrent Rebuild Remembered Sets 51.492ms
+[2025-11-08T15:59:13.367+0000][7][gc,start    ] GC(19) Pause Cleanup
+[2025-11-08T15:59:13.369+0000][7][gc          ] GC(19) Pause Cleanup 67M->67M(256M) 1.173ms
+[2025-11-08T15:59:13.369+0000][7][gc,cpu      ] GC(19) User=0.00s Sys=0.00s Real=0.00s
+[2025-11-08T15:59:13.370+0000][7][safepoint   ] Safepoint "G1Concurrent", Time since last: 55478778 ns, Reaching safepoint: 516888 ns, At safepoint: 3110098 ns, Total: 3626986 ns
+[2025-11-08T15:59:13.372+0000][7][gc,marking  ] GC(19) Concurrent Cleanup for Next Mark
+[2025-11-08T15:59:13.375+0000][7][gc,marking  ] GC(19) Concurrent Cleanup for Next Mark 3.353ms
+[2025-11-08T15:59:13.376+0000][7][gc          ] GC(19) Concurrent Cycle 200.639ms
+[2025-11-08T15:59:14.375+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1002901792 ns, Reaching safepoint: 1248554 ns, At safepoint: 41388 ns, Total: 1289942 ns
+[2025-11-08T15:59:15.860+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1482038505 ns, Reaching safepoint: 2851372 ns, At safepoint: 140827 ns, Total: 2992199 ns
+[2025-11-08T15:59:16.862+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001407683 ns, Reaching safepoint: 873729 ns, At safepoint: 112752 ns, Total: 986481 ns
+[2025-11-08T15:59:17.427+0000][7][gc,start    ] GC(20) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:59:17.427+0000][7][gc,task     ] GC(20) Using 6 workers of 10 for evacuation
+[2025-11-08T15:59:17.429+0000][7][gc,age      ] GC(20) Desired survivor size 8388608 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:59:17.440+0000][7][gc,age      ] GC(20) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:59:17.441+0000][7][gc,age      ] GC(20) - age   1:    4239920 bytes,    4239920 total
+[2025-11-08T15:59:17.442+0000][7][gc,age      ] GC(20) - age   2:    2117176 bytes,    6357096 total
+[2025-11-08T15:59:17.443+0000][7][gc,phases   ] GC(20)   Pre Evacuate Collection Set: 0.7ms
+[2025-11-08T15:59:17.443+0000][7][gc,phases   ] GC(20)   Merge Heap Roots: 0.6ms
+[2025-11-08T15:59:17.446+0000][7][gc,phases   ] GC(20)   Evacuate Collection Set: 6.9ms
+[2025-11-08T15:59:17.448+0000][7][gc,phases   ] GC(20)   Post Evacuate Collection Set: 3.0ms
+[2025-11-08T15:59:17.448+0000][7][gc,phases   ] GC(20)   Other: 4.8ms
+[2025-11-08T15:59:17.449+0000][7][gc,heap     ] GC(20) Eden regions: 31->0(30)
+[2025-11-08T15:59:17.450+0000][7][gc,heap     ] GC(20) Survivor regions: 1->2(4)
+[2025-11-08T15:59:17.450+0000][7][gc,heap     ] GC(20) Old regions: 14->14
+[2025-11-08T15:59:17.451+0000][7][gc,heap     ] GC(20) Archive regions: 2->2
+[2025-11-08T15:59:17.452+0000][7][gc,heap     ] GC(20) Humongous regions: 0->0
+[2025-11-08T15:59:17.452+0000][7][gc,metaspace] GC(20) Metaspace: 51079K(54528K)->51079K(54528K) NonClass: 44216K(46848K)->44216K(46848K) Class: 6863K(7680K)->6863K(7680K)
+[2025-11-08T15:59:17.453+0000][7][gc          ] GC(20) Pause Young (Normal) (G1 Evacuation Pause) 187M->66M(256M) 26.521ms
+[2025-11-08T15:59:17.454+0000][7][gc,cpu      ] GC(20) User=0.07s Sys=0.01s Real=0.03s
+[2025-11-08T15:59:17.455+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 564465756 ns, Reaching safepoint: 243454 ns, At safepoint: 28585692 ns, Total: 28829146 ns
+[2025-11-08T15:59:19.014+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1557809570 ns, Reaching safepoint: 878954 ns, At safepoint: 104985 ns, Total: 983939 ns
+[2025-11-08T15:59:20.017+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1002040250 ns, Reaching safepoint: 789344 ns, At safepoint: 342653 ns, Total: 1131997 ns
+[2025-11-08T15:59:20.178+0000][7][gc,start    ] GC(21) Pause Young (Concurrent Start) (Metadata GC Threshold)
+[2025-11-08T15:59:20.178+0000][7][gc,task     ] GC(21) Using 6 workers of 10 for evacuation
+[2025-11-08T15:59:20.179+0000][7][gc,age      ] GC(21) Desired survivor size 8388608 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:59:20.207+0000][7][gc,age      ] GC(21) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:59:20.208+0000][7][gc,age      ] GC(21) - age   1:    4261048 bytes,    4261048 total
+[2025-11-08T15:59:20.208+0000][7][gc,age      ] GC(21) - age   2:    4055232 bytes,    8316280 total
+[2025-11-08T15:59:20.209+0000][7][gc,age      ] GC(21) - age   3:    2116288 bytes,   10432568 total
+[2025-11-08T15:59:20.210+0000][7][gc,phases   ] GC(21)   Pre Evacuate Collection Set: 0.8ms
+[2025-11-08T15:59:20.211+0000][7][gc,phases   ] GC(21)   Merge Heap Roots: 0.7ms
+[2025-11-08T15:59:20.212+0000][7][gc,phases   ] GC(21)   Evacuate Collection Set: 16.8ms
+[2025-11-08T15:59:20.212+0000][7][gc,phases   ] GC(21)   Post Evacuate Collection Set: 8.7ms
+[2025-11-08T15:59:20.213+0000][7][gc,phases   ] GC(21)   Other: 5.5ms
+[2025-11-08T15:59:20.214+0000][7][gc,heap     ] GC(21) Eden regions: 25->0(30)
+[2025-11-08T15:59:20.214+0000][7][gc,heap     ] GC(21) Survivor regions: 2->3(4)
+[2025-11-08T15:59:20.215+0000][7][gc,heap     ] GC(21) Old regions: 14->14
+[2025-11-08T15:59:20.216+0000][7][gc,heap     ] GC(21) Archive regions: 2->2
+[2025-11-08T15:59:20.217+0000][7][gc,heap     ] GC(21) Humongous regions: 0->0
+[2025-11-08T15:59:20.218+0000][7][gc,metaspace] GC(21) Metaspace: 60114K(63744K)->60114K(63744K) NonClass: 52068K(54784K)->52068K(54784K) Class: 8046K(8960K)->8046K(8960K)
+[2025-11-08T15:59:20.219+0000][7][gc          ] GC(21) Pause Young (Concurrent Start) (Metadata GC Threshold) 164M->69M(256M) 41.790ms
+[2025-11-08T15:59:20.220+0000][7][gc,cpu      ] GC(21) User=0.09s Sys=0.01s Real=0.04s
+[2025-11-08T15:59:20.221+0000][7][gc          ] GC(22) Concurrent Cycle
+[2025-11-08T15:59:20.222+0000][7][gc,marking  ] GC(22) Concurrent Clear Claimed Marks
+[2025-11-08T15:59:20.223+0000][7][gc,marking  ] GC(22) Concurrent Clear Claimed Marks 0.834ms
+[2025-11-08T15:59:20.223+0000][7][gc,marking  ] GC(22) Concurrent Scan Root Regions
+[2025-11-08T15:59:20.235+0000][7][gc,marking  ] GC(22) Concurrent Scan Root Regions 11.501ms
+[2025-11-08T15:59:20.236+0000][7][gc,marking  ] GC(22) Concurrent Mark (34.212s)
+[2025-11-08T15:59:20.237+0000][7][gc,marking  ] GC(22) Concurrent Mark From Roots
+[2025-11-08T15:59:20.238+0000][7][gc,task     ] GC(22) Using 3 workers of 3 for marking
+[2025-11-08T15:59:20.237+0000][7][safepoint   ] Safepoint "CollectForMetadataAllocation", Time since last: 158943433 ns, Reaching safepoint: 933733 ns, At safepoint: 60159078 ns, Total: 61092811 ns
+[2025-11-08T15:59:20.284+0000][7][safepoint   ] Safepoint "CollectForMetadataAllocation", Time since last: 34488526 ns, Reaching safepoint: 4775430 ns, At safepoint: 7574108 ns, Total: 12349538 ns
+[2025-11-08T15:59:20.362+0000][7][gc,marking  ] GC(22) Concurrent Mark From Roots 124.624ms
+[2025-11-08T15:59:20.363+0000][7][gc,marking  ] GC(22) Concurrent Preclean
+[2025-11-08T15:59:20.365+0000][7][gc,marking  ] GC(22) Concurrent Preclean 1.914ms
+[2025-11-08T15:59:20.366+0000][7][gc,marking  ] GC(22) Concurrent Mark (34.212s, 34.341s) 129.454ms
+[2025-11-08T15:59:20.367+0000][7][gc,start    ] GC(22) Pause Remark
+[2025-11-08T15:59:20.384+0000][7][gc          ] GC(22) Pause Remark 75M->75M(256M) 17.189ms
+[2025-11-08T15:59:20.386+0000][7][gc,cpu      ] GC(22) User=0.05s Sys=0.01s Real=0.02s
+[2025-11-08T15:59:20.387+0000][7][safepoint   ] Safepoint "G1Concurrent", Time since last: 82440225 ns, Reaching safepoint: 525388 ns, At safepoint: 19924916 ns, Total: 20450304 ns
+[2025-11-08T15:59:20.408+0000][7][gc,marking  ] GC(22) Concurrent Rebuild Remembered Sets
+[2025-11-08T15:59:20.495+0000][7][gc,marking  ] GC(22) Concurrent Rebuild Remembered Sets 87.192ms
+[2025-11-08T15:59:20.519+0000][7][gc,start    ] GC(22) Pause Cleanup
+[2025-11-08T15:59:20.522+0000][7][gc          ] GC(22) Pause Cleanup 77M->77M(256M) 2.131ms
+[2025-11-08T15:59:20.522+0000][7][gc,cpu      ] GC(22) User=0.00s Sys=0.00s Real=0.00s
+[2025-11-08T15:59:20.523+0000][7][safepoint   ] Safepoint "G1Concurrent", Time since last: 109563661 ns, Reaching safepoint: 22672728 ns, At safepoint: 3940163 ns, Total: 26612891 ns
+[2025-11-08T15:59:20.530+0000][7][gc,marking  ] GC(22) Concurrent Cleanup for Next Mark
+[2025-11-08T15:59:20.537+0000][7][gc,marking  ] GC(22) Concurrent Cleanup for Next Mark 7.251ms
+[2025-11-08T15:59:20.538+0000][7][gc          ] GC(22) Concurrent Cycle 316.615ms
+[2025-11-08T15:59:21.533+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1006489050 ns, Reaching safepoint: 3413451 ns, At safepoint: 195581 ns, Total: 3609032 ns
+[2025-11-08T15:59:22.538+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000501419 ns, Reaching safepoint: 4031166 ns, At safepoint: 112807 ns, Total: 4143973 ns
+[2025-11-08T15:59:23.541+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001854342 ns, Reaching safepoint: 853683 ns, At safepoint: 140304 ns, Total: 993987 ns
+[2025-11-08T15:59:24.543+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001493905 ns, Reaching safepoint: 609459 ns, At safepoint: 87544 ns, Total: 697003 ns
+[2025-11-08T15:59:25.545+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000910196 ns, Reaching safepoint: 1008474 ns, At safepoint: 51467 ns, Total: 1059941 ns
+[2025-11-08T15:59:26.189+0000][7][gc,start    ] GC(23) Pause Young (Concurrent Start) (G1 Evacuation Pause)
+[2025-11-08T15:59:26.190+0000][7][gc,task     ] GC(23) Using 6 workers of 10 for evacuation
+[2025-11-08T15:59:26.191+0000][7][gc,age      ] GC(23) Desired survivor size 10485760 bytes, new threshold 15 (max threshold 15)
+[2025-11-08T15:59:26.222+0000][7][gc,age      ] GC(23) Age table with threshold 15 (max threshold 15)
+[2025-11-08T15:59:26.223+0000][7][gc,age      ] GC(23) - age   1:    6606344 bytes,    6606344 total
+[2025-11-08T15:59:26.224+0000][7][gc,age      ] GC(23) - age   2:    4154496 bytes,   10760840 total
+[2025-11-08T15:59:26.224+0000][7][gc,age      ] GC(23) - age   3:    4016144 bytes,   14776984 total
+[2025-11-08T15:59:26.225+0000][7][gc,age      ] GC(23) - age   4:    2114592 bytes,   16891576 total
+[2025-11-08T15:59:26.226+0000][7][gc,phases   ] GC(23)   Pre Evacuate Collection Set: 1.0ms
+[2025-11-08T15:59:26.226+0000][7][gc,phases   ] GC(23)   Merge Heap Roots: 0.5ms
+[2025-11-08T15:59:26.227+0000][7][gc,phases   ] GC(23)   Evacuate Collection Set: 24.3ms
+[2025-11-08T15:59:26.228+0000][7][gc,phases   ] GC(23)   Post Evacuate Collection Set: 4.1ms
+[2025-11-08T15:59:26.229+0000][7][gc,phases   ] GC(23)   Other: 6.9ms
+[2025-11-08T15:59:26.229+0000][7][gc,heap     ] GC(23) Eden regions: 30->0(28)
+[2025-11-08T15:59:26.230+0000][7][gc,heap     ] GC(23) Survivor regions: 3->5(5)
+[2025-11-08T15:59:26.231+0000][7][gc,heap     ] GC(23) Old regions: 14->14
+[2025-11-08T15:59:26.231+0000][7][gc,heap     ] GC(23) Archive regions: 2->2
+[2025-11-08T15:59:26.232+0000][7][gc,heap     ] GC(23) Humongous regions: 0->0
+[2025-11-08T15:59:26.233+0000][7][gc,metaspace] GC(23) Metaspace: 79993K(84480K)->79993K(84480K) NonClass: 69263K(72704K)->69263K(72704K) Class: 10730K(11776K)->10730K(11776K)
+[2025-11-08T15:59:26.235+0000][7][gc          ] GC(23) Pause Young (Concurrent Start) (G1 Evacuation Pause) 189M->76M(256M) 46.017ms
+[2025-11-08T15:59:26.236+0000][7][gc,cpu      ] GC(23) User=0.13s Sys=0.01s Real=0.05s
+[2025-11-08T15:59:26.238+0000][7][gc          ] GC(24) Concurrent Cycle
+[2025-11-08T15:59:26.238+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 642927074 ns, Reaching safepoint: 828807 ns, At safepoint: 49495479 ns, Total: 50324286 ns
+[2025-11-08T15:59:26.239+0000][7][gc,marking  ] GC(24) Concurrent Clear Claimed Marks
+[2025-11-08T15:59:26.242+0000][7][gc,marking  ] GC(24) Concurrent Clear Claimed Marks 3.087ms
+[2025-11-08T15:59:26.244+0000][7][gc,marking  ] GC(24) Concurrent Scan Root Regions
+[2025-11-08T15:59:26.261+0000][7][gc,marking  ] GC(24) Concurrent Scan Root Regions 17.293ms
+[2025-11-08T15:59:26.263+0000][7][gc,marking  ] GC(24) Concurrent Mark (40.239s)
+[2025-11-08T15:59:26.265+0000][7][gc,marking  ] GC(24) Concurrent Mark From Roots
+[2025-11-08T15:59:26.266+0000][7][gc,task     ] GC(24) Using 3 workers of 3 for marking
+[2025-11-08T15:59:26.364+0000][7][gc,marking  ] GC(24) Concurrent Mark From Roots 99.299ms
+[2025-11-08T15:59:26.365+0000][7][gc,marking  ] GC(24) Concurrent Preclean
+[2025-11-08T15:59:26.366+0000][7][gc,marking  ] GC(24) Concurrent Preclean 1.488ms
+[2025-11-08T15:59:26.368+0000][7][gc,marking  ] GC(24) Concurrent Mark (40.239s, 40.343s) 104.231ms
+[2025-11-08T15:59:26.376+0000][7][gc,start    ] GC(24) Pause Remark
+[2025-11-08T15:59:26.382+0000][7][gc          ] GC(24) Pause Remark 80M->80M(256M) 5.813ms
+[2025-11-08T15:59:26.383+0000][7][gc,cpu      ] GC(24) User=0.01s Sys=0.01s Real=0.00s
+[2025-11-08T15:59:26.384+0000][7][safepoint   ] Safepoint "G1Concurrent", Time since last: 137103050 ns, Reaching safepoint: 503559 ns, At safepoint: 8013444 ns, Total: 8517003 ns
+[2025-11-08T15:59:26.385+0000][7][gc,marking  ] GC(24) Concurrent Rebuild Remembered Sets
+[2025-11-08T15:59:26.444+0000][7][gc,marking  ] GC(24) Concurrent Rebuild Remembered Sets 58.725ms
+[2025-11-08T15:59:26.446+0000][7][gc,start    ] GC(24) Pause Cleanup
+[2025-11-08T15:59:26.447+0000][7][gc          ] GC(24) Pause Cleanup 80M->80M(256M) 1.164ms
+[2025-11-08T15:59:26.448+0000][7][gc,cpu      ] GC(24) User=0.01s Sys=0.00s Real=0.00s
+[2025-11-08T15:59:26.449+0000][7][safepoint   ] Safepoint "G1Concurrent", Time since last: 60771338 ns, Reaching safepoint: 1005320 ns, At safepoint: 3191119 ns, Total: 4196439 ns
+[2025-11-08T15:59:26.450+0000][7][gc,marking  ] GC(24) Concurrent Cleanup for Next Mark
+[2025-11-08T15:59:26.452+0000][7][gc,marking  ] GC(24) Concurrent Cleanup for Next Mark 1.759ms
+[2025-11-08T15:59:26.453+0000][7][gc          ] GC(24) Concurrent Cycle 215.136ms
+[2025-11-08T15:59:27.451+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001702162 ns, Reaching safepoint: 443535 ns, At safepoint: 149612 ns, Total: 593147 ns
+[2025-11-08T15:59:28.453+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000942428 ns, Reaching safepoint: 452068 ns, At safepoint: 70097 ns, Total: 522165 ns
+[2025-11-08T15:59:29.733+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1279482334 ns, Reaching safepoint: 771236 ns, At safepoint: 47457 ns, Total: 818693 ns
+[2025-11-08T15:59:31.099+0000][7][safepoint   ] Safepoint "ICBufferFull", Time since last: 1365416276 ns, Reaching safepoint: 1008866 ns, At safepoint: 98874 ns, Total: 1107740 ns
+[2025-11-08T15:59:32.103+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001473149 ns, Reaching safepoint: 1428994 ns, At safepoint: 177820 ns, Total: 1606814 ns
+[2025-11-08T15:59:33.106+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1002155436 ns, Reaching safepoint: 749465 ns, At safepoint: 72881 ns, Total: 822346 ns
+[2025-11-08T15:59:34.108+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001322586 ns, Reaching safepoint: 653541 ns, At safepoint: 60870 ns, Total: 714411 ns
+[2025-11-08T15:59:35.118+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1006073387 ns, Reaching safepoint: 2503446 ns, At safepoint: 1982243 ns, Total: 4485689 ns
+[2025-11-08T15:59:36.120+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001196148 ns, Reaching safepoint: 704565 ns, At safepoint: 249388 ns, Total: 953953 ns
+[2025-11-08T15:59:37.111+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000940398 ns, Reaching safepoint: 638444 ns, At safepoint: 69634 ns, Total: 708078 ns
+[2025-11-08T15:59:38.113+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000837494 ns, Reaching safepoint: 700355 ns, At safepoint: 86242 ns, Total: 786597 ns
+[2025-11-08T15:59:39.115+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001947989 ns, Reaching safepoint: 360597 ns, At safepoint: 48328 ns, Total: 408925 ns
+[2025-11-08T15:59:40.117+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001076845 ns, Reaching safepoint: 238848 ns, At safepoint: 6159 ns, Total: 245007 ns
+[2025-11-08T15:59:41.119+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001373092 ns, Reaching safepoint: 525941 ns, At safepoint: 106854 ns, Total: 632795 ns
+[2025-11-08T15:59:42.122+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1002370247 ns, Reaching safepoint: 767041 ns, At safepoint: 222732 ns, Total: 989773 ns
+[2025-11-08T15:59:43.124+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001161226 ns, Reaching safepoint: 494316 ns, At safepoint: 73896 ns, Total: 568212 ns
+[2025-11-08T15:59:44.126+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001055870 ns, Reaching safepoint: 781669 ns, At safepoint: 62900 ns, Total: 844569 ns
+[2025-11-08T15:59:44.139+0000][7][gc,start    ] GC(25) Pause Young (Normal) (G1 Evacuation Pause)
+[2025-11-08T15:59:44.141+0000][7][gc,task     ] GC(25) Using 6 workers of 10 for evacuation
+[2025-11-08T15:59:44.142+0000][7][gc,age      ] GC(25) Desired survivor size 10485760 bytes, new threshold 2 (max threshold 15)
+[2025-11-08T15:59:44.177+0000][7][gc,age      ] GC(25) Age table with threshold 2 (max threshold 15)
+[2025-11-08T15:59:44.178+0000][7][gc,age      ] GC(25) - age   1:    3740944 bytes,    3740944 total
+[2025-11-08T15:59:44.178+0000][7][gc,age      ] GC(25) - age   2:    6324168 bytes,   10065112 total
+[2025-11-08T15:59:44.179+0000][7][gc,phases   ] GC(25)   Pre Evacuate Collection Set: 0.5ms
+[2025-11-08T15:59:44.180+0000][7][gc,phases   ] GC(25)   Merge Heap Roots: 0.2ms
+[2025-11-08T15:59:44.181+0000][7][gc,phases   ] GC(25)   Evacuate Collection Set: 30.0ms
+[2025-11-08T15:59:44.181+0000][7][gc,phases   ] GC(25)   Post Evacuate Collection Set: 3.9ms
+[2025-11-08T15:59:44.185+0000][7][gc,phases   ] GC(25)   Other: 5.1ms
+[2025-11-08T15:59:44.186+0000][7][gc,heap     ] GC(25) Eden regions: 28->0(26)
+[2025-11-08T15:59:44.187+0000][7][gc,heap     ] GC(25) Survivor regions: 5->3(5)
+[2025-11-08T15:59:44.188+0000][7][gc,heap     ] GC(25) Old regions: 14->17
+[2025-11-08T15:59:44.189+0000][7][gc,heap     ] GC(25) Archive regions: 2->2
+[2025-11-08T15:59:44.190+0000][7][gc,heap     ] GC(25) Humongous regions: 2->2
+[2025-11-08T15:59:44.190+0000][7][gc,metaspace] GC(25) Metaspace: 87770K(92544K)->87770K(92544K) NonClass: 75949K(79616K)->75949K(79616K) Class: 11820K(12928K)->11820K(12928K)
+[2025-11-08T15:59:44.191+0000][7][gc          ] GC(25) Pause Young (Normal) (G1 Evacuation Pause) 196M->88M(256M) 52.054ms
+[2025-11-08T15:59:44.192+0000][7][gc,cpu      ] GC(25) User=0.17s Sys=0.01s Real=0.05s
+[2025-11-08T15:59:44.193+0000][7][safepoint   ] Safepoint "G1CollectForAllocation", Time since last: 13209641 ns, Reaching safepoint: 499046 ns, At safepoint: 53632097 ns, Total: 54131143 ns
+[2025-11-08T15:59:45.195+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001801765 ns, Reaching safepoint: 486350 ns, At safepoint: 86841 ns, Total: 573191 ns
+[2025-11-08T15:59:46.197+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001241315 ns, Reaching safepoint: 567675 ns, At safepoint: 29350 ns, Total: 597025 ns
+[2025-11-08T15:59:47.199+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000984490 ns, Reaching safepoint: 990631 ns, At safepoint: 104404 ns, Total: 1095035 ns
+[2025-11-08T15:59:48.201+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001265963 ns, Reaching safepoint: 375469 ns, At safepoint: 47977 ns, Total: 423446 ns
+[2025-11-08T15:59:49.202+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000883752 ns, Reaching safepoint: 508171 ns, At safepoint: 93121 ns, Total: 601292 ns
+[2025-11-08T15:59:50.203+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000774063 ns, Reaching safepoint: 303661 ns, At safepoint: 38774 ns, Total: 342435 ns
+[2025-11-08T15:59:51.205+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000902063 ns, Reaching safepoint: 246400 ns, At safepoint: 9046 ns, Total: 255446 ns
+[2025-11-08T15:59:52.206+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000759910 ns, Reaching safepoint: 521589 ns, At safepoint: 65461 ns, Total: 587050 ns
+[2025-11-08T15:59:53.208+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001030002 ns, Reaching safepoint: 709396 ns, At safepoint: 338626 ns, Total: 1048022 ns
+[2025-11-08T15:59:59.210+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 6001949803 ns, Reaching safepoint: 237403 ns, At safepoint: 38701 ns, Total: 276104 ns
+[2025-11-08T16:00:01.211+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 2000737240 ns, Reaching safepoint: 503372 ns, At safepoint: 5708 ns, Total: 509080 ns
+[2025-11-08T16:00:09.210+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 8003002225 ns, Reaching safepoint: 301394 ns, At safepoint: 5054 ns, Total: 306448 ns
+[2025-11-08T16:00:13.212+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 4001729219 ns, Reaching safepoint: 301499 ns, At safepoint: 44188 ns, Total: 345687 ns
+[2025-11-08T16:00:16.214+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 3001046424 ns, Reaching safepoint: 510612 ns, At safepoint: 43876 ns, Total: 554488 ns
+[2025-11-08T16:00:17.215+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001024060 ns, Reaching safepoint: 439955 ns, At safepoint: 33840 ns, Total: 473795 ns
+[2025-11-08T16:00:19.218+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 2002074079 ns, Reaching safepoint: 378057 ns, At safepoint: 43639 ns, Total: 421696 ns
+[2025-11-08T16:00:20.219+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000924151 ns, Reaching safepoint: 287391 ns, At safepoint: 7947 ns, Total: 295338 ns
+[2025-11-08T16:00:26.223+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 6002720556 ns, Reaching safepoint: 852833 ns, At safepoint: 49229 ns, Total: 902062 ns
+[2025-11-08T16:00:29.226+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 3002296161 ns, Reaching safepoint: 598174 ns, At safepoint: 83020 ns, Total: 681194 ns
+[2025-11-08T16:00:43.225+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 14008151332 ns, Reaching safepoint: 485671 ns, At safepoint: 10651 ns, Total: 496322 ns
+[2025-11-08T16:00:44.226+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000748843 ns, Reaching safepoint: 315213 ns, At safepoint: 36686 ns, Total: 351899 ns
+[2025-11-08T16:00:47.228+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 3001182881 ns, Reaching safepoint: 290666 ns, At safepoint: 73084 ns, Total: 363750 ns
+[2025-11-08T16:00:48.261+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1032284566 ns, Reaching safepoint: 331177 ns, At safepoint: 47877 ns, Total: 379054 ns
+[2025-11-08T16:01:03.266+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 15004694522 ns, Reaching safepoint: 711935 ns, At safepoint: 48293 ns, Total: 760228 ns
+[2025-11-08T16:01:26.286+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 23026122365 ns, Reaching safepoint: 415170 ns, At safepoint: 28432 ns, Total: 443602 ns
+[2025-11-08T16:01:29.287+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 3000877740 ns, Reaching safepoint: 387344 ns, At safepoint: 28803 ns, Total: 416147 ns
+[2025-11-08T16:01:32.289+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 3001503989 ns, Reaching safepoint: 279264 ns, At safepoint: 16270 ns, Total: 295534 ns
+[2025-11-08T16:01:33.290+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1000482412 ns, Reaching safepoint: 676487 ns, At safepoint: 116586 ns, Total: 793073 ns
+[2025-11-08T16:01:48.288+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 15003198577 ns, Reaching safepoint: 324297 ns, At safepoint: 23847 ns, Total: 348144 ns
+[2025-11-08T16:01:51.289+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 3000935571 ns, Reaching safepoint: 317563 ns, At safepoint: 35202 ns, Total: 352765 ns
+[2025-11-08T16:01:59.291+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 8001767444 ns, Reaching safepoint: 257309 ns, At safepoint: 15567 ns, Total: 272876 ns
+[2025-11-08T16:02:03.293+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 4001352524 ns, Reaching safepoint: 438413 ns, At safepoint: 6897 ns, Total: 445310 ns
+[2025-11-08T16:02:07.288+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 4001246159 ns, Reaching safepoint: 264093 ns, At safepoint: 18711 ns, Total: 282804 ns
+[2025-11-08T16:02:40.292+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 33008560625 ns, Reaching safepoint: 831344 ns, At safepoint: 74602 ns, Total: 905946 ns
+[2025-11-08T16:02:41.295+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 1001960171 ns, Reaching safepoint: 430119 ns, At safepoint: 30401 ns, Total: 460520 ns
+[2025-11-08T16:02:48.298+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 7002866283 ns, Reaching safepoint: 179978 ns, At safepoint: 3371 ns, Total: 183349 ns
+[2025-11-08T16:03:07.296+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 19004704793 ns, Reaching safepoint: 380239 ns, At safepoint: 49161 ns, Total: 429400 ns
+[2025-11-08T16:03:31.304+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 24007045703 ns, Reaching safepoint: 437531 ns, At safepoint: 66852 ns, Total: 504383 ns
+[2025-11-08T16:03:49.304+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 18005408556 ns, Reaching safepoint: 1090147 ns, At safepoint: 85528 ns, Total: 1175675 ns
+[2025-11-08T16:03:51.306+0000][7][safepoint   ] Safepoint "Cleanup", Time since last: 2001177136 ns, Reaching safepoint: 1112743 ns, At safepoint: 60231 ns, Total: 1172974 ns
+[2025-11-08T16:03:53.262+0000][7][gc,heap,exit] Heap
+[2025-11-08T16:03:53.263+0000][7][gc,heap,exit]  garbage-first heap   total 262144K, used 172303K [0x00000000f0000000, 0x0000000100000000)
+[2025-11-08T16:03:53.263+0000][7][gc,heap,exit]   region size 4096K, 25 young (102400K), 3 survivors (12288K)
+[2025-11-08T16:03:53.264+0000][7][gc,heap,exit]  Metaspace       used 90294K, capacity 93695K, committed 95104K, reserved 1130496K
+[2025-11-08T16:03:53.264+0000][7][gc,heap,exit]   class space    used 12115K, capacity 13143K, committed 13184K, reserved 1048576K

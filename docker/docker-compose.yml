@@ -63,6 +63,7 @@ services:
     environment:
       - http_proxy=${http_proxy}
       - https_proxy=${https_proxy}      
+      - DOCKER_HOST=tcp://host.docker.internal:2375
     depends_on:
       - elasticsearch
     ports:
